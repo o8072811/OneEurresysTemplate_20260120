@@ -125,19 +125,19 @@
     <value>Microsoft JhengHei UI, 12pt</value>
   </data>
   <data name="logInToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>135, 24</value>
+    <value>202, 38</value>
   </data>
   <data name="logInToolStripMenuItem.Text" xml:space="preserve">
     <value>LogIn</value>
   </data>
   <data name="logOutToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>135, 24</value>
+    <value>202, 38</value>
   </data>
   <data name="logOutToolStripMenuItem.Text" xml:space="preserve">
     <value>LogOut</value>
   </data>
   <data name="systemToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>75, 24</value>
+    <value>111, 34</value>
   </data>
   <data name="systemToolStripMenuItem.Text" xml:space="preserve">
     <value>System</value>
@@ -147,67 +147,67 @@
     <value>False</value>
   </data>
   <data name="settingToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>75, 24</value>
+    <value>111, 34</value>
   </data>
   <data name="settingToolStripMenuItem.Text" xml:space="preserve">
     <value>Setting</value>
   </data>
   <data name="englishToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>138, 24</value>
+    <value>207, 38</value>
   </data>
   <data name="englishToolStripMenuItem.Text" xml:space="preserve">
     <value>English</value>
   </data>
   <data name="chineeseToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>138, 24</value>
+    <value>207, 38</value>
   </data>
   <data name="chineeseToolStripMenuItem.Text" xml:space="preserve">
     <value>Chinese</value>
   </data>
   <data name="languageToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>96, 24</value>
+    <value>141, 34</value>
   </data>
   <data name="languageToolStripMenuItem.Text" xml:space="preserve">
     <value>Language</value>
   </data>
   <data name="tsmiImageSaveForCustomerSetting.Size" type="System.Drawing.Size, System.Drawing">
-    <value>190, 24</value>
+    <value>284, 38</value>
   </data>
   <data name="tsmiImageSaveForCustomerSetting.Text" xml:space="preserve">
     <value>客戶端存圖設定</value>
   </data>
   <data name="tsmiImageSaveForMakerSetting.Size" type="System.Drawing.Size, System.Drawing">
-    <value>190, 24</value>
+    <value>284, 38</value>
   </data>
   <data name="tsmiImageSaveForMakerSetting.Text" xml:space="preserve">
     <value>設備商存圖設定</value>
   </data>
   <data name="tsmiImageSaveSetting.Size" type="System.Drawing.Size, System.Drawing">
-    <value>206, 24</value>
+    <value>308, 38</value>
   </data>
   <data name="tsmiImageSaveSetting.Text" xml:space="preserve">
     <value>存圖設定</value>
   </data>
   <data name="tsmiCountSetting.Size" type="System.Drawing.Size, System.Drawing">
-    <value>206, 24</value>
+    <value>308, 38</value>
   </data>
   <data name="tsmiCountSetting.Text" xml:space="preserve">
     <value>計數模式設定</value>
   </data>
   <data name="tsmiAutoDeleteDataSetting.Size" type="System.Drawing.Size, System.Drawing">
-    <value>206, 24</value>
+    <value>308, 38</value>
   </data>
   <data name="tsmiAutoDeleteDataSetting.Text" xml:space="preserve">
     <value>自動刪除圖檔設定</value>
   </data>
   <data name="settingsToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>82, 24</value>
+    <value>122, 34</value>
   </data>
   <data name="settingsToolStripMenuItem.Text" xml:space="preserve">
     <value>Settings</value>
   </data>
   <data name="informationToolStripMenuItem.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 24</value>
+    <value>163, 34</value>
   </data>
   <data name="informationToolStripMenuItem.Text" xml:space="preserve">
     <value>Information</value>
@@ -217,10 +217,10 @@
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
   <data name="menuStrip1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>11, 5, 0, 5</value>
+    <value>17, 8, 0, 8</value>
   </data>
   <data name="menuStrip1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1512, 34</value>
+    <value>1924, 50</value>
   </data>
   <data name="menuStrip1.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -244,73 +244,73 @@
     <value>136, 17</value>
   </metadata>
   <data name="toolStrip_Authority.Size" type="System.Drawing.Size, System.Drawing">
-    <value>67, 20</value>
+    <value>104, 23</value>
   </data>
   <data name="toolStrip_Authority.Text" xml:space="preserve">
     <value>Authority : </value>
   </data>
   <data name="toolStrip_AuthorityVal.Size" type="System.Drawing.Size, System.Drawing">
-    <value>59, 20</value>
+    <value>88, 23</value>
   </data>
   <data name="toolStrip_AuthorityVal.Text" xml:space="preserve">
     <value>Operator</value>
   </data>
   <data name="toolStripStatusLabel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>0, 20</value>
+    <value>0, 23</value>
   </data>
   <data name="toolStripStatusLabel2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>63, 20</value>
+    <value>93, 23</value>
   </data>
   <data name="toolStripStatusLabel2.Text" xml:space="preserve">
     <value>Grabber : </value>
   </data>
   <data name="toolStripStatusLabel3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>0, 20</value>
+    <value>0, 23</value>
   </data>
   <data name="toolStrip_Grabber.Size" type="System.Drawing.Size, System.Drawing">
-    <value>39, 20</value>
+    <value>57, 23</value>
   </data>
   <data name="toolStrip_Grabber.Text" xml:space="preserve">
     <value>None</value>
   </data>
   <data name="toolStripStatusLabel4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 20</value>
+    <value>90, 23</value>
   </data>
   <data name="toolStripStatusLabel4.Text" xml:space="preserve">
     <value>Camera : </value>
   </data>
   <data name="toolStrip_Camera.Size" type="System.Drawing.Size, System.Drawing">
-    <value>36, 20</value>
+    <value>53, 23</value>
   </data>
   <data name="toolStrip_Camera.Text" xml:space="preserve">
     <value>none</value>
   </data>
   <data name="toolStrip_PixelPosition.Size" type="System.Drawing.Size, System.Drawing">
-    <value>90, 20</value>
+    <value>138, 23</value>
   </data>
   <data name="toolStrip_PixelPosition.Text" xml:space="preserve">
     <value>Pixel Position : </value>
   </data>
   <data name="toolStrip_PixelValue.Size" type="System.Drawing.Size, System.Drawing">
-    <value>14, 20</value>
+    <value>20, 23</value>
   </data>
   <data name="toolStrip_PixelValue.Text" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="toolStrip_Pixel.Size" type="System.Drawing.Size, System.Drawing">
-    <value>77, 20</value>
+    <value>117, 23</value>
   </data>
   <data name="toolStrip_Pixel.Text" xml:space="preserve">
     <value>Pixel Value : </value>
   </data>
   <data name="toolStrip_PixelPosValue.Size" type="System.Drawing.Size, System.Drawing">
-    <value>14, 20</value>
+    <value>20, 23</value>
   </data>
   <data name="toolStrip_PixelPosValue.Text" xml:space="preserve">
     <value>0</value>
   </data>
   <data name="lblGRAB_Time_Title.Size" type="System.Drawing.Size, System.Drawing">
-    <value>70, 20</value>
+    <value>105, 23</value>
   </data>
   <data name="lblGRAB_Time_Title.Text" xml:space="preserve">
     <value>GRAB Time</value>
@@ -319,13 +319,13 @@
     <value>False</value>
   </data>
   <data name="lblGRAB_Time.Size" type="System.Drawing.Size, System.Drawing">
-    <value>45, 20</value>
+    <value>45, 23</value>
   </data>
   <data name="lblGRAB_Time.Text" xml:space="preserve">
     <value>0000</value>
   </data>
   <data name="lblALGO_Time_Title.Size" type="System.Drawing.Size, System.Drawing">
-    <value>77, 20</value>
+    <value>115, 23</value>
   </data>
   <data name="lblALGO_Time_Title.Text" xml:space="preserve">
     <value>ALGO Time :</value>
@@ -334,13 +334,13 @@
     <value>False</value>
   </data>
   <data name="lblALGO_Time.Size" type="System.Drawing.Size, System.Drawing">
-    <value>45, 20</value>
+    <value>45, 23</value>
   </data>
   <data name="lblALGO_Time.Text" xml:space="preserve">
     <value>0000</value>
   </data>
   <data name="lblPROTime_Title.Size" type="System.Drawing.Size, System.Drawing">
-    <value>69, 20</value>
+    <value>104, 23</value>
   </data>
   <data name="lblPROTime_Title.Text" xml:space="preserve">
     <value>PRO Time :</value>
@@ -349,16 +349,19 @@
     <value>False</value>
   </data>
   <data name="lblPROTime.Size" type="System.Drawing.Size, System.Drawing">
-    <value>45, 20</value>
+    <value>45, 23</value>
   </data>
   <data name="lblPROTime.Text" xml:space="preserve">
     <value>0000</value>
   </data>
   <data name="statusStrip1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 936</value>
+    <value>0, 1140</value>
+  </data>
+  <data name="statusStrip1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 0, 22, 0</value>
   </data>
   <data name="statusStrip1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1512, 25</value>
+    <value>1924, 30</value>
   </data>
   <data name="statusStrip1.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -391,7 +394,7 @@
     <value>0, 0, 0, 0</value>
   </data>
   <data name="hswin.Size" type="System.Drawing.Size, System.Drawing">
-    <value>878, 853</value>
+    <value>944, 1014</value>
   </data>
   <data name="hswin.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -417,18 +420,17 @@
   <data name="toolStripBtn_CamSetting.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAJnSURBVEhL5ZU7iBNBGMcXtVBPVCwt7DzRwlqwEi8xhXDN
-        5tgk7s56yT08z3h3EcJlZ5grDt3dSRDBTqyFawS1sjnPwnelcGAl11lpk8YHrt9svt3siyOwhYV/+EPI
-        95/fZF5flP9DhLm3TSa8qA0mHmI5vwzqPElOoHecd1jOLwC+TU5gWmIHy6OL8LtHYeArk4rVGr93mHO+
-        D2CLJuP95ASEiF8m7d6UGXW5d4BY7g3Ssd/o3D6BuLQIFb0Q0r7znVD7kw+jrqe11jy12fFdubXmf4fZ
-        bYO5X8NxVGwgLq5p6pwyF8SPMIieWqJeyZj3CtVGzJf0eW9qmcWygQ3mXEDsUCZ1niWDanM1BU66DCtK
-        jpMrl1uHaEVZ4PcPJfe51l73CrVsaNTF6oyfjY4F1m+d2qcRPxCs4KR/wBianGslYHV7Qps+7rvScKK1
-        ybmVIZw6n0mndw6xcZXLG3uJJV7IYAn2OIRUGpsYCXVRa2wF9ZJxbQC3xJdZzg9iJFuG5T6X4UJtJjqB
-        wHKoiWq9F9SLkA0mwHK2Bvfe2cqzAsL5fozEZXD3LMA/+EFw1hkU1fox6d3OQGfux6tcnEHsQPL1XWb8
-        ZxCSznmL+ldaYgzx/tbsIUy8j4dGewdq04qNkQbWU0QPBS35PMz8JxnWVnjmS5b7rrV4LOsbuoHOu+OI
-        jQvO4FEQxP6yLT/v1ovknsu+FYwzmdtFXFryLAxLvITgouyQ8lbBypb8zhkCAvM+dNDr8u3Izis7MPzA
-        zdm2fQRxowuu3056Avc1lvMLgOk/HOY+xnJ+wTY9AOi3hNex/C+lKH8BpHmYCZo/jDoAAAAASUVORK5C
-        YII=
+        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAJTSURBVEhL5ZU7bBNBEIYtoOAlQJQUdICgoEaiQsTBBVIa
+        O/KDu11iOwkBTBJHsnK3o0kRwe2uLYREh6iR0iABFU0IBe8KpEhUiI4KGjc8xKHd2GffXOQgp6Dgl6bx
+        ff7ndnb3v1TqvxADdZODDvvLBX2fckPLFfIRbeB48g3lhhYH/Zo24L7+TLktxfD2Ie7rF1zoxRLeOYCI
+        uzjoaxywTRswpn9y0bxhmOxcaw/z1XXmBa8cDI5S30hM6FZk0rj1jYnggzUTKszXl8JszbNVWFiyv3XY
+        dRfUl+h/Qq9QX6sJIU/wGf2dvun4rAgz7nSYLlZidcGZDsfnID62Trkgz1H/FBfyCQWztcWEMa1czUs0
+        MCs3o4vMZ/DufjrnUmM5TJeShrRGi1XLxpvgL0cEJ+kKjtkN7kBjU3ViVg5G8hNHbBUqsv/Z2NR8z1zI
+        j8xrnYmZd5XLrexkvn5mwIzTN/dCZZWy5/OVte7zjHtlw9zXnyYR91I2JtdXTw2cLlX7G2jKjRTLrWhM
+        pWrUgHIxbZx7ubadFTDE3ZS1clGd5iDfDdqD0Wz5sKlBe+CAen8Z9amYubl9FwF/9E7Btk9R+1Jd74sa
+        IOIOBvptHPq7e5Ct+cRchwz049gKjBiosxzwN4Xz87jpTTZzz9cxYW7SwMHmcepvxUE+6IKdfFm3bzQg
+        i8zMTW71mqgm9Y1k9sL19XOToCYhzalioGZtctI3BWwzX101d8ckr0lgDnJ1shEcpL5bymR/soF6Sbmh
+        tekHB9RDyg0tBuoeB/2V1DLl/on+AKR5mAkfmt/8AAAAAElFTkSuQmCC
 </value>
   </data>
   <data name="toolStripBtn_CamSetting.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
@@ -452,10 +454,10 @@
   <data name="toolStripBtn_Live.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAC2SURBVEhLYxgFo4B6wGttoLfn2oB7PusD/hOP/e56r/f3
-        ghoBB5YTLE2hTATwWh3wCLshhLDfA6gRDGYT7WXM+6w2W/TZ/IcKIQB2zcRhrXotNvNe6waLPssvIMOp
-        boF5r80pmME0sQDd8FELMDDNLaB5JDP8Z2C06LWOs+izeo7bgnUBT7BpJoRBGRRqBINxhwu/RZ/1RPk+
-        +d9QIQQAFxWrA55iMwQnBjqK6KJiFIwCMgEDAwBGy/AgVqRrBwAAAABJRU5ErkJggg==
+        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAC1SURBVEhLY2AYBaOAasBrbaC359qAez7rA/4Tj/3ueq/3
+        90I3y3KCpSm6GIPX6oBHmAYQg/0ewMwwm2gvY95ntdmiz+Y/qukMDAyYGonHWvVabOa91g0WfZZfQIZT
+        3QLzXptTMINpYgG64aMWYGB0w6luAc0jmeE/A6NFr3WcRZ/Vc9wWrAt4gq6RGAzKoDAzjDtc+C36rCfK
+        98n/RjUdVlSsDniKbgBevC7gCdFFxSgYBWQDAEbL8CDuONvAAAAAAElFTkSuQmCC
 </value>
   </data>
   <data name="toolStripBtn_Live.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
@@ -482,9 +484,9 @@
   <data name="toolStripBtn_Stop.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAABNSURBVEhL7YyxCQAxEIBusd9/rKSxtHjLwAl24izL45xv
-        zh/JOzYzyTs2M8k7NjPJOzYzyTs2M8k7NjPJOzYzyTs2M8k7NjPJl+VNZi56/N8NbTcYgAAAAABJRU5E
-        rkJggg==
+        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAABLSURBVEhL7YyxCQAwDIDyWP8/q90FwbUQwVFnluVv7plb
+        ZJfhyGSX4chkl+HIZJfhyGSX4chkl+HIZJfhyGSX4chkl+HIZLcsn/EAevzfDcfPCowAAAAASUVORK5C
+        YII=
 </value>
   </data>
   <data name="toolStripBtn_Stop.ImageScaling" type="System.Windows.Forms.ToolStripItemImageScaling, System.Windows.Forms">
@@ -511,13 +513,12 @@
   <data name="toolStripBtn_SoftTrig.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAE/SURBVEhL5ZSxSgQxEIYDupk9DkWwsPEltLIQKzsR7NWn
-        sBUOO+20tlfwAQRZYZITVBStLGwtLRS7Q91MnMAsxGAjSSH4wcBmJvl/mMxG/Q/I6FVvYTcOsnpbyvm0
-        Fm5Z1MfhjD6Uch503p9BBJcaeKwXZUsehPVmKv5p4FHK+TgLR6lBsf77EzU2QniJxR8stIS9WdmSBwst
-        xOIhnK0aKefD7dlJDWhYb0g5Hx7Pm8TgjS5VT8p5UDMxHfqdGHyLZ4R3stW8HPkdoRU/icbBf/iWbM/H
-        D/VaLN5afRGmTMr58IXvd+KjBl6LjWoHX/h9Z8B9X5d0GTyqqe49cgaOJV0OfhpWgvgHjj8FM0mXg/u/
-        NxgAeYRlSZWFJ+aKTQ5kWRY6U/0W4Y5OFUiqLGTrJTLVnCzLQ9dqUj7/Ikp9AQMhFGvDnXduAAAAAElF
-        TkSuQmCC
+        YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAE4SURBVEhL5ZQxSwQxEIUDupk9DkWwsPFPaGUhVnYi2Ku/
+        wlY47M5Oa3sFf4AgK0zmBBVFKwtbSwvF7lCTiWyxsrxKsikEP5hm5uW97BDWmH+BOrsehYbtUrG7qEvG
+        C91Fodiu4OwR6pLQi/4cMwUMiFwuozYJ5XIbzb8cPaEumSB0jAHZ9h9PzcSY6bVt/ijklXvzqE1CubeE
+        tw9SVKhLJgjtYYCOyi3UJeOFbiHgXa9MD3VJaDU1W+8bv6BdL0wfKsUinv0V9SrQEEud3cFzycSR3Wib
+        e7GX9StDXTJB6KAxH1f0lu2pNnihh5/VSLGJ805ENjPN/yg4OsF5Z1TsWm3+yZPPdRjOOxOE9gcD0si0
+        irMseLHXQegQ+1nQc9P3TPd6ZghnWVApV9QVC9jPht6Yaez9Kb4BAyEUa03XycgAAAAASUVORK5CYII=
 </value>
   </data>
   <data name="toolStripBtn_SoftTrig.ImageTransparentColor" type="System.Drawing.Color, System.Drawing">
@@ -539,40 +540,34 @@
     <value>False</value>
   </data>
   <data name="toolStripLabel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>25, 46</value>
+    <value>38, 71</value>
   </data>
   <data name="toolStripLabel1.Text" xml:space="preserve">
     <value>ID: </value>
   </data>
-  <data name="tsstxtID.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft JhengHei UI, 9pt</value>
-  </data>
   <data name="tsstxtID.Size" type="System.Drawing.Size, System.Drawing">
-    <value>100, 49</value>
+    <value>152, 76</value>
   </data>
   <data name="toolStripLabel2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>30, 46</value>
+    <value>44, 71</value>
   </data>
   <data name="toolStripLabel2.Text" xml:space="preserve">
     <value>SN: </value>
   </data>
-  <data name="tsstxtSN.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft JhengHei UI, 9pt</value>
-  </data>
   <data name="tsstxtSN.Size" type="System.Drawing.Size, System.Drawing">
-    <value>500, 49</value>
-  </data>
-  <data name="tsstxtIsMatch.Font" type="System.Drawing.Font, System.Drawing">
-    <value>Microsoft JhengHei UI, 9pt</value>
+    <value>771, 76</value>
   </data>
   <data name="tsstxtIsMatch.Size" type="System.Drawing.Size, System.Drawing">
-    <value>100, 49</value>
+    <value>153, 76</value>
   </data>
   <data name="toolStrip1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 34</value>
+    <value>0, 50</value>
+  </data>
+  <data name="toolStrip1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 3, 0</value>
   </data>
   <data name="toolStrip1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1512, 49</value>
+    <value>1924, 76</value>
   </data>
   <data name="toolStrip1.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -617,13 +612,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblResult.Location" type="System.Drawing.Point, System.Drawing">
-    <value>377, 2</value>
+    <value>581, 3</value>
   </data>
   <data name="lblResult.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>1, 1, 1, 1</value>
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="lblResult.Size" type="System.Drawing.Size, System.Drawing">
-    <value>247, 42</value>
+    <value>382, 65</value>
   </data>
   <data name="lblResult.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -656,13 +651,13 @@
     <value>Microsoft JhengHei UI, 20.25pt</value>
   </data>
   <data name="lblStatus.Location" type="System.Drawing.Point, System.Drawing">
-    <value>2, 2</value>
+    <value>3, 3</value>
   </data>
   <data name="lblStatus.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>1, 1, 1, 1</value>
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="lblStatus.Size" type="System.Drawing.Size, System.Drawing">
-    <value>372, 42</value>
+    <value>573, 65</value>
   </data>
   <data name="lblStatus.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -689,16 +684,16 @@
     <value>Fill</value>
   </data>
   <data name="tlpStatus.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 2</value>
+    <value>5, 3</value>
   </data>
   <data name="tlpStatus.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="tlpStatus.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tlpStatus.Size" type="System.Drawing.Size, System.Drawing">
-    <value>626, 46</value>
+    <value>966, 71</value>
   </data>
   <data name="tlpStatus.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -716,7 +711,7 @@
     <value>0</value>
   </data>
   <data name="tlpStatus.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblResult" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="lblStatus" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,249" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="lblResult" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="lblStatus" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,386" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="tlpCount.CellBorderStyle" type="System.Windows.Forms.TableLayoutPanelCellBorderStyle, System.Windows.Forms">
     <value>Single</value>
@@ -740,13 +735,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblYield.Location" type="System.Drawing.Point, System.Drawing">
-    <value>263, 1</value>
+    <value>407, 2</value>
   </data>
   <data name="lblYield.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>1, 1, 1, 1</value>
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="lblYield.Size" type="System.Drawing.Size, System.Drawing">
-    <value>145, 36</value>
+    <value>222, 55</value>
   </data>
   <data name="lblYield.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -782,13 +777,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblCount.Location" type="System.Drawing.Point, System.Drawing">
-    <value>1, 1</value>
+    <value>2, 2</value>
   </data>
   <data name="lblCount.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>1, 1, 1, 1</value>
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="lblCount.Size" type="System.Drawing.Size, System.Drawing">
-    <value>260, 36</value>
+    <value>401, 55</value>
   </data>
   <data name="lblCount.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -815,13 +810,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>59, 4</value>
+    <value>90, 6</value>
+  </data>
+  <data name="tableLayoutPanel1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel1.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tableLayoutPanel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>409, 38</value>
+    <value>631, 59</value>
   </data>
   <data name="tableLayoutPanel1.TabIndex" type="System.Int32, mscorlib">
     <value>22</value>
@@ -848,10 +846,13 @@
     <value>Fill</value>
   </data>
   <data name="label4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 1</value>
+    <value>6, 1</value>
+  </data>
+  <data name="label4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>48, 44</value>
+    <value>73, 69</value>
   </data>
   <data name="label4.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -878,13 +879,10 @@
     <value>Fill</value>
   </data>
   <data name="btnReset.Location" type="System.Drawing.Point, System.Drawing">
-    <value>474, 3</value>
-  </data>
-  <data name="btnReset.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>2, 2, 2, 2</value>
+    <value>730, 4</value>
   </data>
   <data name="btnReset.Size" type="System.Drawing.Size, System.Drawing">
-    <value>149, 40</value>
+    <value>232, 63</value>
   </data>
   <data name="btnReset.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -908,16 +906,16 @@
     <value>Fill</value>
   </data>
   <data name="tlpCount.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 52</value>
+    <value>5, 80</value>
   </data>
   <data name="tlpCount.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="tlpCount.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tlpCount.Size" type="System.Drawing.Size, System.Drawing">
-    <value>626, 46</value>
+    <value>966, 71</value>
   </data>
   <data name="tlpCount.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -935,7 +933,7 @@
     <value>1</value>
   </data>
   <data name="tlpCount.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="tableLayoutPanel1" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="label4" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="btnReset" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Absolute,54,Percent,100,Absolute,153" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="tableLayoutPanel1" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="label4" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="btnReset" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Absolute,83,Percent,100,Absolute,238" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="tlpRecipe.CellBorderStyle" type="System.Windows.Forms.TableLayoutPanelCellBorderStyle, System.Windows.Forms">
     <value>Single</value>
@@ -953,10 +951,13 @@
     <value>NoControl</value>
   </data>
   <data name="label2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 1</value>
+    <value>6, 1</value>
+  </data>
+  <data name="label2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>70, 38</value>
+    <value>107, 60</value>
   </data>
   <data name="label2.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -983,10 +984,13 @@
     <value>Fill</value>
   </data>
   <data name="cmbRecipe.Location" type="System.Drawing.Point, System.Drawing">
-    <value>81, 4</value>
+    <value>124, 6</value>
+  </data>
+  <data name="cmbRecipe.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="cmbRecipe.Size" type="System.Drawing.Size, System.Drawing">
-    <value>361, 32</value>
+    <value>557, 45</value>
   </data>
   <data name="cmbRecipe.TabIndex" type="System.Int32, mscorlib">
     <value>2</value>
@@ -1007,10 +1011,13 @@
     <value>Fill</value>
   </data>
   <data name="btnSaveAs.Location" type="System.Drawing.Point, System.Drawing">
-    <value>449, 4</value>
+    <value>692, 6</value>
+  </data>
+  <data name="btnSaveAs.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btnSaveAs.Size" type="System.Drawing.Size, System.Drawing">
-    <value>173, 32</value>
+    <value>268, 50</value>
   </data>
   <data name="btnSaveAs.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -1034,16 +1041,16 @@
     <value>Fill</value>
   </data>
   <data name="tlpRecipe.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 102</value>
+    <value>5, 157</value>
   </data>
   <data name="tlpRecipe.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="tlpRecipe.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tlpRecipe.Size" type="System.Drawing.Size, System.Drawing">
-    <value>626, 40</value>
+    <value>966, 62</value>
   </data>
   <data name="tlpRecipe.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -1061,7 +1068,7 @@
     <value>2</value>
   </data>
   <data name="tlpRecipe.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="label2" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="cmbRecipe" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="btnSaveAs" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Absolute,76,Percent,100,Absolute,179" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="label2" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="cmbRecipe" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="btnSaveAs" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Absolute,117,Percent,100,Absolute,278" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="tableLayoutPanel10.ColumnCount" type="System.Int32, mscorlib">
     <value>1</value>
@@ -1085,10 +1092,13 @@
     <value>NoControl</value>
   </data>
   <data name="label23.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 0</value>
+    <value>5, 0</value>
+  </data>
+  <data name="label23.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label23.Size" type="System.Drawing.Size, System.Drawing">
-    <value>48, 39</value>
+    <value>75, 40</value>
   </data>
   <data name="label23.TabIndex" type="System.Int32, mscorlib">
     <value>6</value>
@@ -1118,10 +1128,13 @@
     <value>微軟正黑體, 14.25pt, style=Bold</value>
   </data>
   <data name="nud_StaticDays.Location" type="System.Drawing.Point, System.Drawing">
-    <value>60, 3</value>
+    <value>94, 5</value>
+  </data>
+  <data name="nud_StaticDays.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="nud_StaticDays.Size" type="System.Drawing.Size, System.Drawing">
-    <value>120, 33</value>
+    <value>185, 45</value>
   </data>
   <data name="nud_StaticDays.TabIndex" type="System.Int32, mscorlib">
     <value>14</value>
@@ -1148,10 +1161,13 @@
     <value>NoControl</value>
   </data>
   <data name="btn_StaticNearDays.Location" type="System.Drawing.Point, System.Drawing">
-    <value>219, 3</value>
+    <value>341, 5</value>
+  </data>
+  <data name="btn_StaticNearDays.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btn_StaticNearDays.Size" type="System.Drawing.Size, System.Drawing">
-    <value>91, 33</value>
+    <value>141, 30</value>
   </data>
   <data name="btn_StaticNearDays.TabIndex" type="System.Int32, mscorlib">
     <value>19</value>
@@ -1184,10 +1200,13 @@
     <value>NoControl</value>
   </data>
   <data name="label18.Location" type="System.Drawing.Point, System.Drawing">
-    <value>186, 0</value>
+    <value>289, 0</value>
+  </data>
+  <data name="label18.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label18.Size" type="System.Drawing.Size, System.Drawing">
-    <value>27, 39</value>
+    <value>42, 40</value>
   </data>
   <data name="label18.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
@@ -1214,13 +1233,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel13.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="tableLayoutPanel13.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel13.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tableLayoutPanel13.Size" type="System.Drawing.Size, System.Drawing">
-    <value>600, 39</value>
+    <value>928, 40</value>
   </data>
   <data name="tableLayoutPanel13.TabIndex" type="System.Int32, mscorlib">
     <value>21</value>
@@ -1247,7 +1269,7 @@
     <value>0, 0, 0, 0</value>
   </data>
   <data name="tabPage3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>592, 384</value>
+    <value>920, 425</value>
   </data>
   <data name="tabPage3.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -1277,10 +1299,13 @@
     <value>120, 30</value>
   </data>
   <data name="tbc_StaticNear.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 48</value>
+    <value>5, 55</value>
+  </data>
+  <data name="tbc_StaticNear.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tbc_StaticNear.Size" type="System.Drawing.Size, System.Drawing">
-    <value>600, 422</value>
+    <value>928, 463</value>
   </data>
   <data name="tbc_StaticNear.TabIndex" type="System.Int32, mscorlib">
     <value>16</value>
@@ -1304,10 +1329,13 @@
     <value>NoControl</value>
   </data>
   <data name="btn_DetailStatic.Location" type="System.Drawing.Point, System.Drawing">
-    <value>489, 476</value>
+    <value>757, 528</value>
+  </data>
+  <data name="btn_DetailStatic.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btn_DetailStatic.Size" type="System.Drawing.Size, System.Drawing">
-    <value>114, 28</value>
+    <value>176, 27</value>
   </data>
   <data name="btn_DetailStatic.TabIndex" type="System.Int32, mscorlib">
     <value>12</value>
@@ -1331,13 +1359,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel12.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 148</value>
+    <value>5, 166</value>
+  </data>
+  <data name="tableLayoutPanel12.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel12.RowCount" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
   <data name="tableLayoutPanel12.Size" type="System.Drawing.Size, System.Drawing">
-    <value>606, 507</value>
+    <value>938, 560</value>
   </data>
   <data name="tableLayoutPanel12.TabIndex" type="System.Int32, mscorlib">
     <value>20</value>
@@ -1379,10 +1410,13 @@
     <value>NoControl</value>
   </data>
   <data name="lbl_Static_Date.Location" type="System.Drawing.Point, System.Drawing">
-    <value>104, 0</value>
+    <value>162, 0</value>
+  </data>
+  <data name="lbl_Static_Date.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lbl_Static_Date.Size" type="System.Drawing.Size, System.Drawing">
-    <value>493, 23</value>
+    <value>761, 22</value>
   </data>
   <data name="lbl_Static_Date.TabIndex" type="System.Int32, mscorlib">
     <value>1</value>
@@ -1415,10 +1449,13 @@
     <value>微軟正黑體, 14.25pt, style=Bold</value>
   </data>
   <data name="label17.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 0</value>
+    <value>5, 0</value>
+  </data>
+  <data name="label17.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label17.Size" type="System.Drawing.Size, System.Drawing">
-    <value>95, 23</value>
+    <value>147, 22</value>
   </data>
   <data name="label17.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -1445,13 +1482,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="tableLayoutPanel11.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel11.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tableLayoutPanel11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>600, 23</value>
+    <value>928, 22</value>
   </data>
   <data name="tableLayoutPanel11.TabIndex" type="System.Int32, mscorlib">
     <value>19</value>
@@ -1477,11 +1517,23 @@
   <data name="Column6.HeaderText" xml:space="preserve">
     <value>統計</value>
   </data>
+  <data name="Column6.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="Column6.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
   <metadata name="Column7.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="Column7.HeaderText" xml:space="preserve">
     <value>總數量</value>
+  </data>
+  <data name="Column7.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="Column7.Width" type="System.Int32, mscorlib">
+    <value>150</value>
   </data>
   <metadata name="Column10.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -1489,11 +1541,23 @@
   <data name="Column10.HeaderText" xml:space="preserve">
     <value>良率</value>
   </data>
+  <data name="Column10.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="Column10.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
   <metadata name="Column8.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
   <data name="Column8.HeaderText" xml:space="preserve">
     <value>OK</value>
+  </data>
+  <data name="Column8.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="Column8.Width" type="System.Int32, mscorlib">
+    <value>150</value>
   </data>
   <metadata name="Column9.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
@@ -1501,14 +1565,26 @@
   <data name="Column9.HeaderText" xml:space="preserve">
     <value>NG</value>
   </data>
+  <data name="Column9.MinimumWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="Column9.Width" type="System.Int32, mscorlib">
+    <value>150</value>
+  </data>
   <data name="dgv_Summery.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
   <data name="dgv_Summery.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 32</value>
+    <value>5, 37</value>
+  </data>
+  <data name="dgv_Summery.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="dgv_Summery.RowHeadersWidth" type="System.Int32, mscorlib">
+    <value>62</value>
   </data>
   <data name="dgv_Summery.Size" type="System.Drawing.Size, System.Drawing">
-    <value>600, 104</value>
+    <value>928, 109</value>
   </data>
   <data name="dgv_Summery.TabIndex" type="System.Int32, mscorlib">
     <value>13</value>
@@ -1529,13 +1605,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel9.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="tableLayoutPanel9.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel9.RowCount" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
   <data name="tableLayoutPanel9.Size" type="System.Drawing.Size, System.Drawing">
-    <value>606, 139</value>
+    <value>938, 151</value>
   </data>
   <data name="tableLayoutPanel9.TabIndex" type="System.Int32, mscorlib">
     <value>17</value>
@@ -1559,13 +1638,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="tableLayoutPanel10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel10.RowCount" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
   <data name="tableLayoutPanel10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>612, 658</value>
+    <value>948, 731</value>
   </data>
   <data name="tableLayoutPanel10.TabIndex" type="System.Int32, mscorlib">
     <value>18</value>
@@ -1588,11 +1670,14 @@
   <data name="tp_ProStatic.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 33</value>
   </data>
+  <data name="tp_ProStatic.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
   <data name="tp_ProStatic.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tp_ProStatic.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 664</value>
+    <value>958, 741</value>
   </data>
   <data name="tp_ProStatic.TabIndex" type="System.Int32, mscorlib">
     <value>5</value>
@@ -1619,13 +1704,16 @@
     <value>NoControl</value>
   </data>
   <data name="chkIsIDCompare.Location" type="System.Drawing.Point, System.Drawing">
-    <value>103, 48</value>
+    <value>159, 74</value>
+  </data>
+  <data name="chkIsIDCompare.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkIsIDCompare.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
     <value>No</value>
   </data>
   <data name="chkIsIDCompare.Size" type="System.Drawing.Size, System.Drawing">
-    <value>48, 28</value>
+    <value>70, 40</value>
   </data>
   <data name="chkIsIDCompare.TabIndex" type="System.Int32, mscorlib">
     <value>30</value>
@@ -1649,10 +1737,13 @@
     <value>NoControl</value>
   </data>
   <data name="label6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>11, 49</value>
+    <value>17, 76</value>
+  </data>
+  <data name="label6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>112, 24</value>
+    <value>173, 37</value>
   </data>
   <data name="label6.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -1673,10 +1764,16 @@
     <value>1</value>
   </data>
   <data name="groupBox1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>7, 564</value>
+    <value>11, 870</value>
+  </data>
+  <data name="groupBox1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="groupBox1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>326, 82</value>
+    <value>504, 126</value>
   </data>
   <data name="groupBox1.TabIndex" type="System.Int32, mscorlib">
     <value>46</value>
@@ -1703,10 +1800,13 @@
     <value>NoControl</value>
   </data>
   <data name="label19.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 40</value>
+    <value>5, 61</value>
+  </data>
+  <data name="label19.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label19.Size" type="System.Drawing.Size, System.Drawing">
-    <value>123, 34</value>
+    <value>189, 52</value>
   </data>
   <data name="label19.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -1736,10 +1836,13 @@
     <value>NoControl</value>
   </data>
   <data name="label15.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 0</value>
+    <value>5, 0</value>
+  </data>
+  <data name="label15.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label15.Size" type="System.Drawing.Size, System.Drawing">
-    <value>123, 40</value>
+    <value>189, 61</value>
   </data>
   <data name="label15.TabIndex" type="System.Int32, mscorlib">
     <value>25</value>
@@ -1766,13 +1869,13 @@
     <value>Fill</value>
   </data>
   <data name="nud_Chipping_Height.Location" type="System.Drawing.Point, System.Drawing">
-    <value>132, 42</value>
+    <value>204, 64</value>
   </data>
   <data name="nud_Chipping_Height.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nud_Chipping_Height.Size" type="System.Drawing.Size, System.Drawing">
-    <value>139, 33</value>
+    <value>214, 45</value>
   </data>
   <data name="nud_Chipping_Height.TabIndex" type="System.Int32, mscorlib">
     <value>26</value>
@@ -1799,10 +1902,13 @@
     <value>Fill</value>
   </data>
   <data name="label16.Location" type="System.Drawing.Point, System.Drawing">
-    <value>277, 0</value>
+    <value>428, 0</value>
+  </data>
+  <data name="label16.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label16.Size" type="System.Drawing.Size, System.Drawing">
-    <value>50, 40</value>
+    <value>77, 61</value>
   </data>
   <data name="label16.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -1835,10 +1941,13 @@
     <value>NoControl</value>
   </data>
   <data name="label20.Location" type="System.Drawing.Point, System.Drawing">
-    <value>277, 40</value>
+    <value>428, 61</value>
+  </data>
+  <data name="label20.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label20.Size" type="System.Drawing.Size, System.Drawing">
-    <value>50, 40</value>
+    <value>77, 62</value>
   </data>
   <data name="label20.TabIndex" type="System.Int32, mscorlib">
     <value>30</value>
@@ -1865,13 +1974,13 @@
     <value>Fill</value>
   </data>
   <data name="nud_Chipping_Width.Location" type="System.Drawing.Point, System.Drawing">
-    <value>132, 2</value>
+    <value>204, 3</value>
   </data>
   <data name="nud_Chipping_Width.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nud_Chipping_Width.Size" type="System.Drawing.Size, System.Drawing">
-    <value>139, 33</value>
+    <value>214, 45</value>
   </data>
   <data name="nud_Chipping_Width.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -1892,13 +2001,16 @@
     <value>5</value>
   </data>
   <data name="tableLayoutPanel8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>7, 22</value>
+    <value>11, 34</value>
+  </data>
+  <data name="tableLayoutPanel8.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel8.RowCount" type="System.Int32, mscorlib">
     <value>2</value>
   </data>
   <data name="tableLayoutPanel8.Size" type="System.Drawing.Size, System.Drawing">
-    <value>330, 80</value>
+    <value>510, 123</value>
   </data>
   <data name="tableLayoutPanel8.TabIndex" type="System.Int32, mscorlib">
     <value>42</value>
@@ -1928,10 +2040,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_HOR.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="ckb_IsDetect_GLASS_BR_HOR.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_HOR.Size" type="System.Drawing.Size, System.Drawing">
-    <value>279, 24</value>
+    <value>421, 37</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_HOR.TabIndex" type="System.Int32, mscorlib">
     <value>38</value>
@@ -1958,10 +2073,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_HYP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 33</value>
+    <value>5, 52</value>
+  </data>
+  <data name="ckb_IsDetect_GLASS_BR_HYP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_HYP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>260, 24</value>
+    <value>392, 37</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_HYP.TabIndex" type="System.Int32, mscorlib">
     <value>36</value>
@@ -1988,10 +2106,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_VER.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 63</value>
+    <value>5, 99</value>
+  </data>
+  <data name="ckb_IsDetect_GLASS_BR_VER.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_VER.Size" type="System.Drawing.Size, System.Drawing">
-    <value>279, 26</value>
+    <value>421, 39</value>
   </data>
   <data name="ckb_IsDetect_GLASS_BR_VER.TabIndex" type="System.Int32, mscorlib">
     <value>37</value>
@@ -2015,13 +2136,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel7.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 29</value>
+    <value>5, 43</value>
+  </data>
+  <data name="tableLayoutPanel7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel7.RowCount" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
   <data name="tableLayoutPanel7.Size" type="System.Drawing.Size, System.Drawing">
-    <value>324, 92</value>
+    <value>500, 143</value>
   </data>
   <data name="tableLayoutPanel7.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -2042,10 +2166,16 @@
     <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="ckb_IsDetect_GLASS_BR_HOR" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_GLASS_BR_HYP" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_GLASS_BR_VER" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Percent,33.33333,Percent,33.33333,Percent,33.33333" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="groupBox7.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 437</value>
+    <value>9, 674</value>
+  </data>
+  <data name="groupBox7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox7.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="groupBox7.Size" type="System.Drawing.Size, System.Drawing">
-    <value>330, 124</value>
+    <value>510, 191</value>
   </data>
   <data name="groupBox7.TabIndex" type="System.Int32, mscorlib">
     <value>41</value>
@@ -2075,10 +2205,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_HOR.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="ckb_IsDetect_GLASS_UR_HOR.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_HOR.Size" type="System.Drawing.Size, System.Drawing">
-    <value>279, 28</value>
+    <value>421, 40</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_HOR.TabIndex" type="System.Int32, mscorlib">
     <value>32</value>
@@ -2105,10 +2238,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_HYP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 38</value>
+    <value>5, 60</value>
+  </data>
+  <data name="ckb_IsDetect_GLASS_UR_HYP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_HYP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>260, 28</value>
+    <value>392, 40</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_HYP.TabIndex" type="System.Int32, mscorlib">
     <value>33</value>
@@ -2135,10 +2271,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_VER.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 73</value>
+    <value>5, 115</value>
+  </data>
+  <data name="ckb_IsDetect_GLASS_UR_VER.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_VER.Size" type="System.Drawing.Size, System.Drawing">
-    <value>279, 28</value>
+    <value>421, 40</value>
   </data>
   <data name="ckb_IsDetect_GLASS_UR_VER.TabIndex" type="System.Int32, mscorlib">
     <value>34</value>
@@ -2162,13 +2301,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 29</value>
+    <value>5, 43</value>
+  </data>
+  <data name="tableLayoutPanel6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel6.RowCount" type="System.Int32, mscorlib">
     <value>3</value>
   </data>
   <data name="tableLayoutPanel6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>324, 106</value>
+    <value>500, 165</value>
   </data>
   <data name="tableLayoutPanel6.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -2189,10 +2331,16 @@
     <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="ckb_IsDetect_GLASS_UR_HOR" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_GLASS_UR_HYP" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_GLASS_UR_VER" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Percent,33.33333,Percent,33.33333,Percent,33.33333" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="groupBox6.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 293</value>
+    <value>9, 452</value>
+  </data>
+  <data name="groupBox6.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox6.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="groupBox6.Size" type="System.Drawing.Size, System.Drawing">
-    <value>330, 138</value>
+    <value>510, 213</value>
   </data>
   <data name="groupBox6.TabIndex" type="System.Int32, mscorlib">
     <value>40</value>
@@ -2222,10 +2370,13 @@
     <value>Fill</value>
   </data>
   <data name="ckb_IsDetect_AA_UP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="ckb_IsDetect_AA_UP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_AA_UP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>318, 25</value>
+    <value>490, 39</value>
   </data>
   <data name="ckb_IsDetect_AA_UP.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -2255,10 +2406,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_AA_BOTTOM.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 34</value>
+    <value>5, 54</value>
+  </data>
+  <data name="ckb_IsDetect_AA_BOTTOM.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_AA_BOTTOM.Size" type="System.Drawing.Size, System.Drawing">
-    <value>318, 25</value>
+    <value>490, 39</value>
   </data>
   <data name="ckb_IsDetect_AA_BOTTOM.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -2288,10 +2442,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_AA_LEFT.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 65</value>
+    <value>5, 103</value>
+  </data>
+  <data name="ckb_IsDetect_AA_LEFT.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_AA_LEFT.Size" type="System.Drawing.Size, System.Drawing">
-    <value>318, 25</value>
+    <value>490, 39</value>
   </data>
   <data name="ckb_IsDetect_AA_LEFT.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -2321,10 +2478,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_AA_UL_HYP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 96</value>
+    <value>5, 152</value>
+  </data>
+  <data name="ckb_IsDetect_AA_UL_HYP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_AA_UL_HYP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>318, 25</value>
+    <value>490, 39</value>
   </data>
   <data name="ckb_IsDetect_AA_UL_HYP.TabIndex" type="System.Int32, mscorlib">
     <value>30</value>
@@ -2354,10 +2514,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckb_IsDetect_AA_BL_HYP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 127</value>
+    <value>5, 201</value>
+  </data>
+  <data name="ckb_IsDetect_AA_BL_HYP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckb_IsDetect_AA_BL_HYP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>318, 29</value>
+    <value>490, 40</value>
   </data>
   <data name="ckb_IsDetect_AA_BL_HYP.TabIndex" type="System.Int32, mscorlib">
     <value>31</value>
@@ -2381,13 +2544,16 @@
     <value>Fill</value>
   </data>
   <data name="tableLayoutPanel5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 29</value>
+    <value>5, 43</value>
+  </data>
+  <data name="tableLayoutPanel5.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel5.RowCount" type="System.Int32, mscorlib">
     <value>5</value>
   </data>
   <data name="tableLayoutPanel5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>324, 159</value>
+    <value>500, 246</value>
   </data>
   <data name="tableLayoutPanel5.TabIndex" type="System.Int32, mscorlib">
     <value>40</value>
@@ -2408,10 +2574,16 @@
     <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="ckb_IsDetect_AA_UP" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_AA_BOTTOM" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_AA_LEFT" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_AA_UL_HYP" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="ckb_IsDetect_AA_BL_HYP" Row="4" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Percent,20,Percent,20,Percent,20,Percent,20,Percent,20" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="groupBox5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 96</value>
+    <value>9, 148</value>
+  </data>
+  <data name="groupBox5.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox5.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="groupBox5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>330, 191</value>
+    <value>510, 294</value>
   </data>
   <data name="groupBox5.TabIndex" type="System.Int32, mscorlib">
     <value>39</value>
@@ -2432,10 +2604,16 @@
     <value>4</value>
   </data>
   <data name="groupBox4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 6</value>
+    <value>9, 9</value>
+  </data>
+  <data name="groupBox4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox4.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="groupBox4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>342, 652</value>
+    <value>529, 1005</value>
   </data>
   <data name="groupBox4.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -2462,10 +2640,13 @@
     <value>NoControl</value>
   </data>
   <data name="checkBox11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>28, 362</value>
+    <value>43, 558</value>
+  </data>
+  <data name="checkBox11.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="checkBox11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>279, 28</value>
+    <value>421, 40</value>
   </data>
   <data name="checkBox11.TabIndex" type="System.Int32, mscorlib">
     <value>35</value>
@@ -2488,11 +2669,14 @@
   <data name="tabPage2.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 33</value>
   </data>
+  <data name="tabPage2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
   <data name="tabPage2.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tabPage2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 664</value>
+    <value>958, 741</value>
   </data>
   <data name="tabPage2.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
@@ -2522,10 +2706,13 @@
     <value>NoControl</value>
   </data>
   <data name="ckbIsInsideInspect.Location" type="System.Drawing.Point, System.Drawing">
-    <value>15, 48</value>
+    <value>23, 74</value>
+  </data>
+  <data name="ckbIsInsideInspect.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="ckbIsInsideInspect.Size" type="System.Drawing.Size, System.Drawing">
-    <value>15, 14</value>
+    <value>22, 21</value>
   </data>
   <data name="ckbIsInsideInspect.TabIndex" type="System.Int32, mscorlib">
     <value>18</value>
@@ -2546,10 +2733,13 @@
     <value>NoControl</value>
   </data>
   <data name="label12.Location" type="System.Drawing.Point, System.Drawing">
-    <value>45, 42</value>
+    <value>70, 65</value>
+  </data>
+  <data name="label12.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label12.Size" type="System.Drawing.Size, System.Drawing">
-    <value>53, 24</value>
+    <value>82, 37</value>
   </data>
   <data name="label12.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
@@ -2576,10 +2766,16 @@
     <value>Fill</value>
   </data>
   <data name="groupBox3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 541</value>
+    <value>5, 834</value>
+  </data>
+  <data name="groupBox3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="groupBox3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>606, 84</value>
+    <value>938, 129</value>
   </data>
   <data name="groupBox3.TabIndex" type="System.Int32, mscorlib">
     <value>46</value>
@@ -2609,10 +2805,13 @@
     <value>Fill</value>
   </data>
   <data name="chkFakeChippingPassUse.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="chkFakeChippingPassUse.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkFakeChippingPassUse.Size" type="System.Drawing.Size, System.Drawing">
-    <value>25, 31</value>
+    <value>38, 47</value>
   </data>
   <data name="chkFakeChippingPassUse.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -2633,13 +2832,13 @@
     <value>Fill</value>
   </data>
   <data name="nudFakeChippingHeight.Location" type="System.Drawing.Point, System.Drawing">
-    <value>252, 2</value>
+    <value>390, 3</value>
   </data>
   <data name="nudFakeChippingHeight.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudFakeChippingHeight.Size" type="System.Drawing.Size, System.Drawing">
-    <value>93, 33</value>
+    <value>143, 45</value>
   </data>
   <data name="nudFakeChippingHeight.TabIndex" type="System.Int32, mscorlib">
     <value>26</value>
@@ -2669,10 +2868,13 @@
     <value>NoControl</value>
   </data>
   <data name="label13.Location" type="System.Drawing.Point, System.Drawing">
-    <value>34, 0</value>
+    <value>53, 0</value>
+  </data>
+  <data name="label13.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label13.Size" type="System.Drawing.Size, System.Drawing">
-    <value>130, 37</value>
+    <value>200, 57</value>
   </data>
   <data name="label13.TabIndex" type="System.Int32, mscorlib">
     <value>25</value>
@@ -2705,10 +2907,13 @@
     <value>Microsoft JhengHei UI, 12pt</value>
   </data>
   <data name="label14.Location" type="System.Drawing.Point, System.Drawing">
-    <value>170, 0</value>
+    <value>263, 0</value>
+  </data>
+  <data name="label14.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label14.Size" type="System.Drawing.Size, System.Drawing">
-    <value>76, 37</value>
+    <value>117, 57</value>
   </data>
   <data name="label14.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -2732,13 +2937,16 @@
     <value>3</value>
   </data>
   <data name="tableLayoutPanel4.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 294</value>
+    <value>9, 453</value>
+  </data>
+  <data name="tableLayoutPanel4.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel4.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tableLayoutPanel4.Size" type="System.Drawing.Size, System.Drawing">
-    <value>348, 37</value>
+    <value>538, 57</value>
   </data>
   <data name="tableLayoutPanel4.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -2756,16 +2964,16 @@
     <value>0</value>
   </data>
   <data name="tableLayoutPanel4.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="chkFakeChippingPassUse" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="nudFakeChippingHeight" Row="0" RowSpan="1" Column="3" ColumnSpan="1" /&gt;&lt;Control Name="label13" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="label14" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Absolute,31,Absolute,136,Absolute,82,Absolute,99" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="chkFakeChippingPassUse" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="nudFakeChippingHeight" Row="0" RowSpan="1" Column="3" ColumnSpan="1" /&gt;&lt;Control Name="label13" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;Control Name="label14" Row="0" RowSpan="1" Column="2" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Absolute,48,Absolute,210,Absolute,127,Absolute,153" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="nudLengthChipping.Location" type="System.Drawing.Point, System.Drawing">
-    <value>240, 64</value>
+    <value>371, 99</value>
   </data>
   <data name="nudLengthChipping.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudLengthChipping.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 33</value>
+    <value>172, 45</value>
   </data>
   <data name="nudLengthChipping.TabIndex" type="System.Int32, mscorlib">
     <value>24</value>
@@ -2789,10 +2997,13 @@
     <value>NoControl</value>
   </data>
   <data name="label11.Location" type="System.Drawing.Point, System.Drawing">
-    <value>105, 72</value>
+    <value>162, 111</value>
+  </data>
+  <data name="label11.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label11.Size" type="System.Drawing.Size, System.Drawing">
-    <value>129, 24</value>
+    <value>199, 37</value>
   </data>
   <data name="label11.TabIndex" type="System.Int32, mscorlib">
     <value>23</value>
@@ -2822,10 +3033,13 @@
     <value>NoControl</value>
   </data>
   <data name="label9.Location" type="System.Drawing.Point, System.Drawing">
-    <value>34, 0</value>
+    <value>53, 0</value>
+  </data>
+  <data name="label9.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label9.Size" type="System.Drawing.Size, System.Drawing">
-    <value>194, 41</value>
+    <value>299, 63</value>
   </data>
   <data name="label9.TabIndex" type="System.Int32, mscorlib">
     <value>22</value>
@@ -2852,13 +3066,13 @@
     <value>Fill</value>
   </data>
   <data name="nudCornerRTMax.Location" type="System.Drawing.Point, System.Drawing">
-    <value>234, 2</value>
+    <value>362, 3</value>
   </data>
   <data name="nudCornerRTMax.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudCornerRTMax.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 33</value>
+    <value>171, 45</value>
   </data>
   <data name="nudCornerRTMax.TabIndex" type="System.Int32, mscorlib">
     <value>23</value>
@@ -2888,10 +3102,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkCornerChipLTEnable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 85</value>
+    <value>5, 131</value>
+  </data>
+  <data name="chkCornerChipLTEnable.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkCornerChipLTEnable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>25, 35</value>
+    <value>38, 53</value>
   </data>
   <data name="chkCornerChipLTEnable.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -2918,10 +3135,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkCornerChipRTEnable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="chkCornerChipRTEnable.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkCornerChipRTEnable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>25, 35</value>
+    <value>38, 53</value>
   </data>
   <data name="chkCornerChipRTEnable.TabIndex" type="System.Int32, mscorlib">
     <value>26</value>
@@ -2942,13 +3162,13 @@
     <value>Fill</value>
   </data>
   <data name="nudCornerLTMax.Location" type="System.Drawing.Point, System.Drawing">
-    <value>234, 84</value>
+    <value>362, 129</value>
   </data>
   <data name="nudCornerLTMax.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudCornerLTMax.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 33</value>
+    <value>171, 45</value>
   </data>
   <data name="nudCornerLTMax.TabIndex" type="System.Int32, mscorlib">
     <value>19</value>
@@ -2975,10 +3195,13 @@
     <value>NoControl</value>
   </data>
   <data name="label5.Location" type="System.Drawing.Point, System.Drawing">
-    <value>34, 82</value>
+    <value>53, 126</value>
+  </data>
+  <data name="label5.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label5.Size" type="System.Drawing.Size, System.Drawing">
-    <value>194, 41</value>
+    <value>299, 63</value>
   </data>
   <data name="label5.TabIndex" type="System.Int32, mscorlib">
     <value>18</value>
@@ -3011,10 +3234,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkCornerChipRBEnable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 44</value>
+    <value>5, 68</value>
+  </data>
+  <data name="chkCornerChipRBEnable.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkCornerChipRBEnable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>25, 35</value>
+    <value>38, 53</value>
   </data>
   <data name="chkCornerChipRBEnable.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -3038,10 +3264,13 @@
     <value>NoControl</value>
   </data>
   <data name="label10.Location" type="System.Drawing.Point, System.Drawing">
-    <value>34, 41</value>
+    <value>53, 63</value>
+  </data>
+  <data name="label10.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label10.Size" type="System.Drawing.Size, System.Drawing">
-    <value>194, 41</value>
+    <value>299, 63</value>
   </data>
   <data name="label10.TabIndex" type="System.Int32, mscorlib">
     <value>24</value>
@@ -3068,13 +3297,13 @@
     <value>Fill</value>
   </data>
   <data name="nudCornerRBMax.Location" type="System.Drawing.Point, System.Drawing">
-    <value>234, 43</value>
+    <value>362, 66</value>
   </data>
   <data name="nudCornerRBMax.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudCornerRBMax.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 33</value>
+    <value>171, 45</value>
   </data>
   <data name="nudCornerRBMax.TabIndex" type="System.Int32, mscorlib">
     <value>25</value>
@@ -3104,10 +3333,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkCornerChipLBEnable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 126</value>
+    <value>5, 194</value>
+  </data>
+  <data name="chkCornerChipLBEnable.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkCornerChipLBEnable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>25, 36</value>
+    <value>38, 55</value>
   </data>
   <data name="chkCornerChipLBEnable.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -3131,10 +3363,13 @@
     <value>NoControl</value>
   </data>
   <data name="label8.Location" type="System.Drawing.Point, System.Drawing">
-    <value>34, 123</value>
+    <value>53, 189</value>
+  </data>
+  <data name="label8.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label8.Size" type="System.Drawing.Size, System.Drawing">
-    <value>194, 42</value>
+    <value>299, 65</value>
   </data>
   <data name="label8.TabIndex" type="System.Int32, mscorlib">
     <value>20</value>
@@ -3161,13 +3396,13 @@
     <value>Fill</value>
   </data>
   <data name="nudCornerLBMax.Location" type="System.Drawing.Point, System.Drawing">
-    <value>234, 125</value>
+    <value>362, 192</value>
   </data>
   <data name="nudCornerLBMax.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudCornerLBMax.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 33</value>
+    <value>171, 45</value>
   </data>
   <data name="nudCornerLBMax.TabIndex" type="System.Int32, mscorlib">
     <value>21</value>
@@ -3188,13 +3423,16 @@
     <value>11</value>
   </data>
   <data name="tableLayoutPanel2.Location" type="System.Drawing.Point, System.Drawing">
-    <value>6, 102</value>
+    <value>9, 157</value>
+  </data>
+  <data name="tableLayoutPanel2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel2.RowCount" type="System.Int32, mscorlib">
     <value>4</value>
   </data>
   <data name="tableLayoutPanel2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>348, 165</value>
+    <value>538, 254</value>
   </data>
   <data name="tableLayoutPanel2.TabIndex" type="System.Int32, mscorlib">
     <value>22</value>
@@ -3221,10 +3459,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkChipEnable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>9, 41</value>
+    <value>14, 63</value>
+  </data>
+  <data name="chkChipEnable.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkChipEnable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>89, 28</value>
+    <value>133, 40</value>
   </data>
   <data name="chkChipEnable.TabIndex" type="System.Int32, mscorlib">
     <value>17</value>
@@ -3248,10 +3489,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblChippingTHS.Location" type="System.Drawing.Point, System.Drawing">
-    <value>130, 19</value>
+    <value>201, 29</value>
+  </data>
+  <data name="lblChippingTHS.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblChippingTHS.Size" type="System.Drawing.Size, System.Drawing">
-    <value>93, 24</value>
+    <value>144, 37</value>
   </data>
   <data name="lblChippingTHS.TabIndex" type="System.Int32, mscorlib">
     <value>14</value>
@@ -3275,13 +3519,13 @@
     <value>5</value>
   </data>
   <data name="nudAreaChipping.Location" type="System.Drawing.Point, System.Drawing">
-    <value>229, 11</value>
+    <value>354, 17</value>
   </data>
   <data name="nudAreaChipping.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudAreaChipping.Size" type="System.Drawing.Size, System.Drawing">
-    <value>111, 33</value>
+    <value>172, 45</value>
   </data>
   <data name="nudAreaChipping.TabIndex" type="System.Int32, mscorlib">
     <value>16</value>
@@ -3308,10 +3552,16 @@
     <value>Fill</value>
   </data>
   <data name="grbChipping.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="grbChipping.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="grbChipping.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="grbChipping.Size" type="System.Drawing.Size, System.Drawing">
-    <value>606, 337</value>
+    <value>938, 519</value>
   </data>
   <data name="grbChipping.TabIndex" type="System.Int32, mscorlib">
     <value>44</value>
@@ -3338,10 +3588,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkBaliEnable.Location" type="System.Drawing.Point, System.Drawing">
-    <value>10, 44</value>
+    <value>15, 68</value>
+  </data>
+  <data name="chkBaliEnable.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkBaliEnable.Size" type="System.Drawing.Size, System.Drawing">
-    <value>15, 14</value>
+    <value>22, 21</value>
   </data>
   <data name="chkBaliEnable.TabIndex" type="System.Int32, mscorlib">
     <value>18</value>
@@ -3359,13 +3612,13 @@
     <value>0</value>
   </data>
   <data name="nudAreaBali.Location" type="System.Drawing.Point, System.Drawing">
-    <value>240, 30</value>
+    <value>371, 46</value>
   </data>
   <data name="nudAreaBali.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudAreaBali.Size" type="System.Drawing.Size, System.Drawing">
-    <value>120, 33</value>
+    <value>185, 45</value>
   </data>
   <data name="nudAreaBali.TabIndex" type="System.Int32, mscorlib">
     <value>17</value>
@@ -3389,10 +3642,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblBaliTHS.Location" type="System.Drawing.Point, System.Drawing">
-    <value>110, 38</value>
+    <value>170, 59</value>
+  </data>
+  <data name="lblBaliTHS.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblBaliTHS.Size" type="System.Drawing.Size, System.Drawing">
-    <value>124, 24</value>
+    <value>192, 37</value>
   </data>
   <data name="lblBaliTHS.TabIndex" type="System.Int32, mscorlib">
     <value>15</value>
@@ -3419,10 +3675,16 @@
     <value>Fill</value>
   </data>
   <data name="grbBali.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 346</value>
+    <value>5, 534</value>
+  </data>
+  <data name="grbBali.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="grbBali.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="grbBali.Size" type="System.Drawing.Size, System.Drawing">
-    <value>606, 89</value>
+    <value>938, 136</value>
   </data>
   <data name="grbBali.TabIndex" type="System.Int32, mscorlib">
     <value>43</value>
@@ -3446,13 +3708,16 @@
     <value>Top</value>
   </data>
   <data name="tableLayoutPanel3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 3</value>
+    <value>5, 5</value>
+  </data>
+  <data name="tableLayoutPanel3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tableLayoutPanel3.RowCount" type="System.Int32, mscorlib">
     <value>4</value>
   </data>
   <data name="tableLayoutPanel3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>612, 628</value>
+    <value>948, 968</value>
   </data>
   <data name="tableLayoutPanel3.TabIndex" type="System.Int32, mscorlib">
     <value>46</value>
@@ -3470,16 +3735,19 @@
     <value>0</value>
   </data>
   <data name="tableLayoutPanel3.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="groupBox3" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="grbChipping" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="grbBali" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,343,Absolute,95,Absolute,100,Absolute,8" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="groupBox3" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="grbChipping" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="grbBali" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,529,Absolute,146,Absolute,154,Absolute,12" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="tpRecipeSetting.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 33</value>
   </data>
+  <data name="tpRecipeSetting.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
   <data name="tpRecipeSetting.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 3, 3, 3</value>
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="tpRecipeSetting.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 664</value>
+    <value>958, 741</value>
   </data>
   <data name="tpRecipeSetting.TabIndex" type="System.Int32, mscorlib">
     <value>0</value>
@@ -3503,13 +3771,13 @@
     <value>NoControl</value>
   </data>
   <data name="btnInspectOnce.Location" type="System.Drawing.Point, System.Drawing">
-    <value>384, 615</value>
+    <value>593, 948</value>
   </data>
   <data name="btnInspectOnce.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="btnInspectOnce.Size" type="System.Drawing.Size, System.Drawing">
-    <value>145, 34</value>
+    <value>224, 52</value>
   </data>
   <data name="btnInspectOnce.TabIndex" type="System.Int32, mscorlib">
     <value>48</value>
@@ -3533,13 +3801,16 @@
     <value>Microsoft JhengHei UI, 9pt</value>
   </data>
   <data name="lsbExceptFiles.ItemHeight" type="System.Int32, mscorlib">
-    <value>15</value>
+    <value>23</value>
   </data>
   <data name="lsbExceptFiles.Location" type="System.Drawing.Point, System.Drawing">
-    <value>5, 562</value>
+    <value>8, 866</value>
+  </data>
+  <data name="lsbExceptFiles.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="lsbExceptFiles.Size" type="System.Drawing.Size, System.Drawing">
-    <value>375, 34</value>
+    <value>577, 50</value>
   </data>
   <data name="lsbExceptFiles.TabIndex" type="System.Int32, mscorlib">
     <value>51</value>
@@ -3560,10 +3831,13 @@
     <value>NoControl</value>
   </data>
   <data name="label1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 40</value>
+    <value>19, 62</value>
+  </data>
+  <data name="label1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>93, 24</value>
+    <value>144, 37</value>
   </data>
   <data name="label1.TabIndex" type="System.Int32, mscorlib">
     <value>28</value>
@@ -3590,13 +3864,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkImageInvert.Location" type="System.Drawing.Point, System.Drawing">
-    <value>174, 39</value>
+    <value>269, 60</value>
   </data>
   <data name="chkImageInvert.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="chkImageInvert.Size" type="System.Drawing.Size, System.Drawing">
-    <value>86, 28</value>
+    <value>128, 40</value>
   </data>
   <data name="chkImageInvert.TabIndex" type="System.Int32, mscorlib">
     <value>29</value>
@@ -3617,13 +3891,13 @@
     <value>1</value>
   </data>
   <data name="nudPixelSize.Location" type="System.Drawing.Point, System.Drawing">
-    <value>174, 72</value>
+    <value>269, 111</value>
   </data>
   <data name="nudPixelSize.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudPixelSize.Size" type="System.Drawing.Size, System.Drawing">
-    <value>120, 33</value>
+    <value>185, 45</value>
   </data>
   <data name="nudPixelSize.TabIndex" type="System.Int32, mscorlib">
     <value>30</value>
@@ -3641,13 +3915,13 @@
     <value>2</value>
   </data>
   <data name="nudDistance.Location" type="System.Drawing.Point, System.Drawing">
-    <value>174, 109</value>
+    <value>269, 168</value>
   </data>
   <data name="nudDistance.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="nudDistance.Size" type="System.Drawing.Size, System.Drawing">
-    <value>120, 33</value>
+    <value>185, 45</value>
   </data>
   <data name="nudDistance.TabIndex" type="System.Int32, mscorlib">
     <value>32</value>
@@ -3668,10 +3942,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblPixelSize.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 74</value>
+    <value>19, 114</value>
+  </data>
+  <data name="lblPixelSize.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblPixelSize.Size" type="System.Drawing.Size, System.Drawing">
-    <value>147, 24</value>
+    <value>227, 37</value>
   </data>
   <data name="lblPixelSize.TabIndex" type="System.Int32, mscorlib">
     <value>31</value>
@@ -3695,10 +3972,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblSideWidth.Location" type="System.Drawing.Point, System.Drawing">
-    <value>12, 111</value>
+    <value>19, 171</value>
+  </data>
+  <data name="lblSideWidth.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblSideWidth.Size" type="System.Drawing.Size, System.Drawing">
-    <value>149, 24</value>
+    <value>230, 37</value>
   </data>
   <data name="lblSideWidth.TabIndex" type="System.Int32, mscorlib">
     <value>27</value>
@@ -3722,10 +4002,13 @@
     <value>NoControl</value>
   </data>
   <data name="label3.Location" type="System.Drawing.Point, System.Drawing">
-    <value>25, 159</value>
+    <value>39, 245</value>
+  </data>
+  <data name="label3.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label3.Size" type="System.Drawing.Size, System.Drawing">
-    <value>112, 24</value>
+    <value>173, 37</value>
   </data>
   <data name="label3.TabIndex" type="System.Int32, mscorlib">
     <value>35</value>
@@ -3752,13 +4035,16 @@
     <value>NoControl</value>
   </data>
   <data name="chkFlipRow.Location" type="System.Drawing.Point, System.Drawing">
-    <value>246, 159</value>
+    <value>380, 245</value>
+  </data>
+  <data name="chkFlipRow.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkFlipRow.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
     <value>No</value>
   </data>
   <data name="chkFlipRow.Size" type="System.Drawing.Size, System.Drawing">
-    <value>48, 28</value>
+    <value>70, 40</value>
   </data>
   <data name="chkFlipRow.TabIndex" type="System.Int32, mscorlib">
     <value>33</value>
@@ -3785,13 +4071,16 @@
     <value>NoControl</value>
   </data>
   <data name="chkFlipCol.Location" type="System.Drawing.Point, System.Drawing">
-    <value>177, 159</value>
+    <value>274, 245</value>
+  </data>
+  <data name="chkFlipCol.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkFlipCol.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
     <value>No</value>
   </data>
   <data name="chkFlipCol.Size" type="System.Drawing.Size, System.Drawing">
-    <value>48, 28</value>
+    <value>70, 40</value>
   </data>
   <data name="chkFlipCol.TabIndex" type="System.Int32, mscorlib">
     <value>34</value>
@@ -3817,8 +4106,14 @@
   <data name="groupBox2.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
   </data>
+  <data name="groupBox2.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="groupBox2.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
   <data name="groupBox2.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 204</value>
+    <value>958, 314</value>
   </data>
   <data name="groupBox2.TabIndex" type="System.Int32, mscorlib">
     <value>50</value>
@@ -3845,10 +4140,13 @@
     <value>Microsoft JhengHei UI, 14.25pt, style=Bold</value>
   </data>
   <data name="btnPLC_Send_NG_Signal.Location" type="System.Drawing.Point, System.Drawing">
-    <value>161, 263</value>
+    <value>249, 405</value>
+  </data>
+  <data name="btnPLC_Send_NG_Signal.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btnPLC_Send_NG_Signal.Size" type="System.Drawing.Size, System.Drawing">
-    <value>182, 66</value>
+    <value>281, 102</value>
   </data>
   <data name="btnPLC_Send_NG_Signal.TabIndex" type="System.Int32, mscorlib">
     <value>50</value>
@@ -3872,10 +4170,13 @@
     <value>Microsoft JhengHei UI, 14.25pt, style=Bold</value>
   </data>
   <data name="lblPLC_Status.Location" type="System.Drawing.Point, System.Drawing">
-    <value>242, 24</value>
+    <value>374, 37</value>
+  </data>
+  <data name="lblPLC_Status.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblPLC_Status.Size" type="System.Drawing.Size, System.Drawing">
-    <value>101, 33</value>
+    <value>156, 51</value>
   </data>
   <data name="lblPLC_Status.TabIndex" type="System.Int32, mscorlib">
     <value>49</value>
@@ -3905,10 +4206,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblPort.Location" type="System.Drawing.Point, System.Drawing">
-    <value>217, 106</value>
+    <value>335, 163</value>
+  </data>
+  <data name="lblPort.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblPort.Size" type="System.Drawing.Size, System.Drawing">
-    <value>41, 20</value>
+    <value>60, 30</value>
   </data>
   <data name="lblPort.TabIndex" type="System.Int32, mscorlib">
     <value>48</value>
@@ -3932,10 +4236,13 @@
     <value>Microsoft JhengHei UI, 9pt</value>
   </data>
   <data name="txtPort.Location" type="System.Drawing.Point, System.Drawing">
-    <value>264, 103</value>
+    <value>408, 159</value>
+  </data>
+  <data name="txtPort.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="txtPort.Size" type="System.Drawing.Size, System.Drawing">
-    <value>68, 23</value>
+    <value>103, 30</value>
   </data>
   <data name="txtPort.TabIndex" type="System.Int32, mscorlib">
     <value>47</value>
@@ -3959,10 +4266,13 @@
     <value>Microsoft JhengHei UI, 9pt</value>
   </data>
   <data name="txtPLCIP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>91, 103</value>
+    <value>141, 159</value>
+  </data>
+  <data name="txtPLCIP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="txtPLCIP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>120, 23</value>
+    <value>183, 30</value>
   </data>
   <data name="txtPLCIP.TabIndex" type="System.Int32, mscorlib">
     <value>46</value>
@@ -3989,13 +4299,16 @@
     <value>NoControl</value>
   </data>
   <data name="chkIsComm.Location" type="System.Drawing.Point, System.Drawing">
-    <value>189, 33</value>
+    <value>292, 51</value>
+  </data>
+  <data name="chkIsComm.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkIsComm.RightToLeft" type="System.Windows.Forms.RightToLeft, System.Windows.Forms">
     <value>No</value>
   </data>
   <data name="chkIsComm.Size" type="System.Drawing.Size, System.Drawing">
-    <value>44, 24</value>
+    <value>63, 34</value>
   </data>
   <data name="chkIsComm.TabIndex" type="System.Int32, mscorlib">
     <value>37</value>
@@ -4022,10 +4335,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblPLCIP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>25, 106</value>
+    <value>39, 163</value>
+  </data>
+  <data name="lblPLCIP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblPLCIP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>57, 20</value>
+    <value>82, 30</value>
   </data>
   <data name="lblPLCIP.TabIndex" type="System.Int32, mscorlib">
     <value>45</value>
@@ -4049,10 +4365,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblIsComm.Location" type="System.Drawing.Point, System.Drawing">
-    <value>27, 31</value>
+    <value>42, 48</value>
+  </data>
+  <data name="lblIsComm.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblIsComm.Size" type="System.Drawing.Size, System.Drawing">
-    <value>112, 24</value>
+    <value>173, 37</value>
   </data>
   <data name="lblIsComm.TabIndex" type="System.Int32, mscorlib">
     <value>36</value>
@@ -4079,10 +4398,13 @@
     <value>NoControl</value>
   </data>
   <data name="label7.Location" type="System.Drawing.Point, System.Drawing">
-    <value>25, 171</value>
+    <value>39, 264</value>
+  </data>
+  <data name="label7.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="label7.Size" type="System.Drawing.Size, System.Drawing">
-    <value>96, 20</value>
+    <value>143, 30</value>
   </data>
   <data name="label7.TabIndex" type="System.Int32, mscorlib">
     <value>44</value>
@@ -4109,10 +4431,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblDevice.Location" type="System.Drawing.Point, System.Drawing">
-    <value>25, 136</value>
+    <value>39, 210</value>
+  </data>
+  <data name="lblDevice.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblDevice.Size" type="System.Drawing.Size, System.Drawing">
-    <value>37, 20</value>
+    <value>55, 30</value>
   </data>
   <data name="lblDevice.TabIndex" type="System.Int32, mscorlib">
     <value>43</value>
@@ -4136,10 +4461,13 @@
     <value>Microsoft JhengHei UI, 9pt</value>
   </data>
   <data name="txtPCIP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>91, 69</value>
+    <value>141, 106</value>
+  </data>
+  <data name="txtPCIP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="txtPCIP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>120, 23</value>
+    <value>183, 30</value>
   </data>
   <data name="txtPCIP.TabIndex" type="System.Int32, mscorlib">
     <value>42</value>
@@ -4166,10 +4494,13 @@
     <value>NoControl</value>
   </data>
   <data name="lblPCIP.Location" type="System.Drawing.Point, System.Drawing">
-    <value>25, 72</value>
+    <value>39, 111</value>
+  </data>
+  <data name="lblPCIP.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 5, 0</value>
   </data>
   <data name="lblPCIP.Size" type="System.Drawing.Size, System.Drawing">
-    <value>49, 20</value>
+    <value>70, 30</value>
   </data>
   <data name="lblPCIP.TabIndex" type="System.Int32, mscorlib">
     <value>41</value>
@@ -4193,10 +4524,13 @@
     <value>Microsoft JhengHei UI, 9pt</value>
   </data>
   <data name="txtDevice.Location" type="System.Drawing.Point, System.Drawing">
-    <value>91, 135</value>
+    <value>141, 208</value>
+  </data>
+  <data name="txtDevice.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="txtDevice.Size" type="System.Drawing.Size, System.Drawing">
-    <value>59, 23</value>
+    <value>89, 30</value>
   </data>
   <data name="txtDevice.TabIndex" type="System.Int32, mscorlib">
     <value>39</value>
@@ -4220,10 +4554,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkString.Location" type="System.Drawing.Point, System.Drawing">
-    <value>156, 135</value>
+    <value>241, 208</value>
+  </data>
+  <data name="chkString.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkString.Size" type="System.Drawing.Size, System.Drawing">
-    <value>60, 24</value>
+    <value>87, 34</value>
   </data>
   <data name="chkString.TabIndex" type="System.Int32, mscorlib">
     <value>40</value>
@@ -4250,10 +4587,13 @@
     <value>NoControl</value>
   </data>
   <data name="btnConnect.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 67</value>
+    <value>351, 103</value>
+  </data>
+  <data name="btnConnect.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btnConnect.Size" type="System.Drawing.Size, System.Drawing">
-    <value>107, 26</value>
+    <value>165, 40</value>
   </data>
   <data name="btnConnect.TabIndex" type="System.Int32, mscorlib">
     <value>35</value>
@@ -4277,10 +4617,13 @@
     <value>Microsoft JhengHei UI, 9pt</value>
   </data>
   <data name="txtData.Location" type="System.Drawing.Point, System.Drawing">
-    <value>127, 168</value>
+    <value>196, 259</value>
+  </data>
+  <data name="txtData.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="txtData.Size" type="System.Drawing.Size, System.Drawing">
-    <value>207, 23</value>
+    <value>318, 30</value>
   </data>
   <data name="txtData.TabIndex" type="System.Int32, mscorlib">
     <value>36</value>
@@ -4304,10 +4647,13 @@
     <value>NoControl</value>
   </data>
   <data name="btnWrite.Location" type="System.Drawing.Point, System.Drawing">
-    <value>288, 133</value>
+    <value>445, 205</value>
+  </data>
+  <data name="btnWrite.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btnWrite.Size" type="System.Drawing.Size, System.Drawing">
-    <value>46, 26</value>
+    <value>71, 40</value>
   </data>
   <data name="btnWrite.TabIndex" type="System.Int32, mscorlib">
     <value>38</value>
@@ -4334,10 +4680,13 @@
     <value>NoControl</value>
   </data>
   <data name="btnRead.Location" type="System.Drawing.Point, System.Drawing">
-    <value>227, 133</value>
+    <value>351, 205</value>
+  </data>
+  <data name="btnRead.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="btnRead.Size" type="System.Drawing.Size, System.Drawing">
-    <value>55, 26</value>
+    <value>85, 40</value>
   </data>
   <data name="btnRead.TabIndex" type="System.Int32, mscorlib">
     <value>37</value>
@@ -4361,10 +4710,16 @@
     <value>Microsoft JhengHei UI, 12pt</value>
   </data>
   <data name="grbComm.Location" type="System.Drawing.Point, System.Drawing">
-    <value>4, 210</value>
+    <value>6, 324</value>
+  </data>
+  <data name="grbComm.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="grbComm.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="grbComm.Size" type="System.Drawing.Size, System.Drawing">
-    <value>378, 335</value>
+    <value>584, 516</value>
   </data>
   <data name="grbComm.TabIndex" type="System.Int32, mscorlib">
     <value>42</value>
@@ -4391,10 +4746,13 @@
     <value>NoControl</value>
   </data>
   <data name="chkRunBatch.Location" type="System.Drawing.Point, System.Drawing">
-    <value>317, 626</value>
+    <value>490, 965</value>
+  </data>
+  <data name="chkRunBatch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="chkRunBatch.Size" type="System.Drawing.Size, System.Drawing">
-    <value>15, 14</value>
+    <value>22, 21</value>
   </data>
   <data name="chkRunBatch.TabIndex" type="System.Int32, mscorlib">
     <value>49</value>
@@ -4415,13 +4773,13 @@
     <value>NoControl</value>
   </data>
   <data name="btnLoadBatch.Location" type="System.Drawing.Point, System.Drawing">
-    <value>174, 615</value>
+    <value>269, 948</value>
   </data>
   <data name="btnLoadBatch.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="btnLoadBatch.Size" type="System.Drawing.Size, System.Drawing">
-    <value>137, 34</value>
+    <value>212, 52</value>
   </data>
   <data name="btnLoadBatch.TabIndex" type="System.Int32, mscorlib">
     <value>48</value>
@@ -4445,13 +4803,13 @@
     <value>NoControl</value>
   </data>
   <data name="btnLoadImage.Location" type="System.Drawing.Point, System.Drawing">
-    <value>16, 615</value>
+    <value>25, 948</value>
   </data>
   <data name="btnLoadImage.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="btnLoadImage.Size" type="System.Drawing.Size, System.Drawing">
-    <value>137, 34</value>
+    <value>212, 52</value>
   </data>
   <data name="btnLoadImage.TabIndex" type="System.Int32, mscorlib">
     <value>46</value>
@@ -4474,8 +4832,11 @@
   <data name="tabPage1.Location" type="System.Drawing.Point, System.Drawing">
     <value>4, 33</value>
   </data>
+  <data name="tabPage1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
   <data name="tabPage1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>618, 664</value>
+    <value>958, 741</value>
   </data>
   <data name="tabPage1.TabIndex" type="System.Int32, mscorlib">
     <value>3</value>
@@ -4507,8 +4868,11 @@
   <data name="tabControl1.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
   </data>
+  <data name="tabControl1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
   <data name="tabControl1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>626, 701</value>
+    <value>966, 778</value>
   </data>
   <data name="tabControl1.TabIndex" type="System.Int32, mscorlib">
     <value>50</value>
@@ -4529,10 +4893,13 @@
     <value>Fill</value>
   </data>
   <data name="panel1.Location" type="System.Drawing.Point, System.Drawing">
-    <value>3, 147</value>
+    <value>5, 227</value>
+  </data>
+  <data name="panel1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
   </data>
   <data name="panel1.Size" type="System.Drawing.Size, System.Drawing">
-    <value>626, 701</value>
+    <value>966, 778</value>
   </data>
   <data name="panel1.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
@@ -4553,16 +4920,16 @@
     <value>Fill</value>
   </data>
   <data name="tlpRight.Location" type="System.Drawing.Point, System.Drawing">
-    <value>879, 1</value>
+    <value>946, 2</value>
   </data>
   <data name="tlpRight.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>1, 1, 1, 1</value>
+    <value>2, 2, 2, 2</value>
   </data>
   <data name="tlpRight.RowCount" type="System.Int32, mscorlib">
     <value>4</value>
   </data>
   <data name="tlpRight.Size" type="System.Drawing.Size, System.Drawing">
-    <value>632, 851</value>
+    <value>976, 1010</value>
   </data>
   <data name="tlpRight.TabIndex" type="System.Int32, mscorlib">
     <value>4</value>
@@ -4580,22 +4947,22 @@
     <value>1</value>
   </data>
   <data name="tlpRight.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="tlpStatus" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="tlpCount" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="tlpRecipe" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="panel1" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,50,Absolute,50,Absolute,44,Percent,100,Absolute,20,Absolute,20,Absolute,20,Absolute,20" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="tlpStatus" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="tlpCount" Row="1" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="tlpRecipe" Row="2" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="panel1" Row="3" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100" /&gt;&lt;Rows Styles="Absolute,77,Absolute,77,Absolute,68,Percent,100,Absolute,31,Absolute,31,Absolute,31,Absolute,31" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <data name="tlpMain.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
     <value>Fill</value>
   </data>
   <data name="tlpMain.Location" type="System.Drawing.Point, System.Drawing">
-    <value>0, 83</value>
+    <value>0, 126</value>
   </data>
   <data name="tlpMain.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>3, 2, 3, 2</value>
+    <value>5, 3, 5, 3</value>
   </data>
   <data name="tlpMain.RowCount" type="System.Int32, mscorlib">
     <value>1</value>
   </data>
   <data name="tlpMain.Size" type="System.Drawing.Size, System.Drawing">
-    <value>1512, 853</value>
+    <value>1924, 1014</value>
   </data>
   <data name="tlpMain.TabIndex" type="System.Int32, mscorlib">
     <value>21</value>
@@ -4613,7 +4980,7 @@
     <value>0</value>
   </data>
   <data name="tlpMain.LayoutSettings" type="System.Windows.Forms.TableLayoutSettings, System.Windows.Forms">
-    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="hswin" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="tlpRight" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,634" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
+    <value>&lt;?xml version="1.0" encoding="utf-16"?&gt;&lt;TableLayoutSettings&gt;&lt;Controls&gt;&lt;Control Name="hswin" Row="0" RowSpan="1" Column="0" ColumnSpan="1" /&gt;&lt;Control Name="tlpRight" Row="0" RowSpan="1" Column="1" ColumnSpan="1" /&gt;&lt;/Controls&gt;&lt;Columns Styles="Percent,100,Absolute,980" /&gt;&lt;Rows Styles="Percent,100" /&gt;&lt;/TableLayoutSettings&gt;</value>
   </data>
   <metadata name="timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>365, 17</value>
@@ -4631,10 +4998,10 @@
     <value>25</value>
   </metadata>
   <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
-    <value>11, 24</value>
+    <value>17, 37</value>
   </data>
   <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
-    <value>1512, 961</value>
+    <value>1924, 1170</value>
   </data>
   <data name="$this.Font" type="System.Drawing.Font, System.Drawing">
     <value>Microsoft JhengHei UI, 14.25pt</value>
@@ -6752,10 +7119,10 @@
 </value>
   </data>
   <data name="$this.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
-    <value>6, 6, 6, 6</value>
+    <value>9, 9, 9, 9</value>
   </data>
   <data name="$this.MaximumSize" type="System.Drawing.Size, System.Drawing">
-    <value>1920, 1076</value>
+    <value>2955, 1628</value>
   </data>
   <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
     <value>CenterScreen</value>

@@ -17,7 +17,6 @@ namespace OneEuresysTemplate.Properties {
         
         private static Settings defaultInstance = ((Settings)(global::System.Configuration.ApplicationSettingsBase.Synchronized(new Settings())));
         
-
         public static Settings Default {
             get {
                 return defaultInstance;
@@ -119,10 +118,113 @@ namespace OneEuresysTemplate.Properties {
                 this["SaveImageNum"] = value;
             }
         }
-
-        public bool AutoDelImgOriDir { get; internal set; }
-        public int ImgOriDeleteDirLevel { get; internal set; }
-        public string mSavingFolder { get; internal set; }
-        public object ImgOriSavDiriLmt { get; internal set; }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("8")]
+        public int ShiftDayBegin_Hour {
+            get {
+                return ((int)(this["ShiftDayBegin_Hour"]));
+            }
+            set {
+                this["ShiftDayBegin_Hour"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public int ShiftDayBegin_Min {
+            get {
+                return ((int)(this["ShiftDayBegin_Min"]));
+            }
+            set {
+                this["ShiftDayBegin_Min"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("20")]
+        public int ShiftDayEnd_Hour {
+            get {
+                return ((int)(this["ShiftDayEnd_Hour"]));
+            }
+            set {
+                this["ShiftDayEnd_Hour"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public int ShiftDayEnd_Min {
+            get {
+                return ((int)(this["ShiftDayEnd_Min"]));
+            }
+            set {
+                this["ShiftDayEnd_Min"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("20")]
+        public int ShiftNightBegin_Hour {
+            get {
+                return ((int)(this["ShiftNightBegin_Hour"]));
+            }
+            set {
+                this["ShiftNightBegin_Hour"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public int ShiftNightBegin_Min {
+            get {
+                return ((int)(this["ShiftNightBegin_Min"]));
+            }
+            set {
+                this["ShiftNightBegin_Min"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("8")]
+        public int ShiftNightEnd_Hour {
+            get {
+                return ((int)(this["ShiftNightEnd_Hour"]));
+            }
+            set {
+                this["ShiftNightEnd_Hour"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("0")]
+        public int ShiftNightEnd_Min {
+            get {
+                return ((int)(this["ShiftNightEnd_Min"]));
+            }
+            set {
+                this["ShiftNightEnd_Min"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string MeasFileSaveFolder {
+            get {
+                return ((string)(this["MeasFileSaveFolder"]));
+            }
+            set {
+                this["MeasFileSaveFolder"] = value;
+            }
+        }
     }
 }

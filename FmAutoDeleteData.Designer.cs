@@ -62,7 +62,7 @@ namespace OneEuresysTemplate
             this.tableLayoutPanel4.Controls.Add(this.btnClose, 2, 4);
             this.tableLayoutPanel4.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tableLayoutPanel4.Location = new System.Drawing.Point(0, 0);
-            this.tableLayoutPanel4.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.tableLayoutPanel4.Margin = new System.Windows.Forms.Padding(4);
             this.tableLayoutPanel4.Name = "tableLayoutPanel4";
             this.tableLayoutPanel4.RowCount = 5;
             this.tableLayoutPanel4.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 19.9992F));
@@ -105,7 +105,7 @@ namespace OneEuresysTemplate
             "4",
             "5"});
             this.cmbImgOriDeleteDirLevel.Location = new System.Drawing.Point(219, 57);
-            this.cmbImgOriDeleteDirLevel.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.cmbImgOriDeleteDirLevel.Margin = new System.Windows.Forms.Padding(6);
             this.cmbImgOriDeleteDirLevel.Name = "cmbImgOriDeleteDirLevel";
             this.cmbImgOriDeleteDirLevel.Size = new System.Drawing.Size(273, 39);
             this.cmbImgOriDeleteDirLevel.TabIndex = 60;
@@ -132,7 +132,7 @@ namespace OneEuresysTemplate
             this.nudImgOriSavDiriLmt.Font = new System.Drawing.Font("Times New Roman", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.nudImgOriSavDiriLmt.ForeColor = System.Drawing.Color.Black;
             this.nudImgOriSavDiriLmt.Location = new System.Drawing.Point(217, 157);
-            this.nudImgOriSavDiriLmt.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.nudImgOriSavDiriLmt.Margin = new System.Windows.Forms.Padding(4);
             this.nudImgOriSavDiriLmt.Maximum = new decimal(new int[] {
             999999999,
             0,
@@ -193,7 +193,7 @@ namespace OneEuresysTemplate
             this.txtImgOriSaveDir.Font = new System.Drawing.Font("微軟正黑體", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(136)));
             this.txtImgOriSaveDir.ForeColor = System.Drawing.Color.Black;
             this.txtImgOriSaveDir.Location = new System.Drawing.Point(217, 106);
-            this.txtImgOriSaveDir.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtImgOriSaveDir.Margin = new System.Windows.Forms.Padding(4);
             this.txtImgOriSaveDir.Name = "txtImgOriSaveDir";
             this.txtImgOriSaveDir.Size = new System.Drawing.Size(396, 39);
             this.txtImgOriSaveDir.TabIndex = 57;
@@ -211,7 +211,7 @@ namespace OneEuresysTemplate
             "不使用",
             "使用"});
             this.cmbAutoDelImgOriDir.Location = new System.Drawing.Point(219, 6);
-            this.cmbAutoDelImgOriDir.Margin = new System.Windows.Forms.Padding(6, 6, 6, 6);
+            this.cmbAutoDelImgOriDir.Margin = new System.Windows.Forms.Padding(6);
             this.cmbAutoDelImgOriDir.Name = "cmbAutoDelImgOriDir";
             this.cmbAutoDelImgOriDir.Size = new System.Drawing.Size(273, 39);
             this.cmbAutoDelImgOriDir.TabIndex = 62;
@@ -236,7 +236,7 @@ namespace OneEuresysTemplate
             this.btnClose.Dock = System.Windows.Forms.DockStyle.Left;
             this.btnClose.Font = new System.Drawing.Font("微軟正黑體", 12F);
             this.btnClose.Location = new System.Drawing.Point(502, 208);
-            this.btnClose.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(4);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(112, 48);
             this.btnClose.TabIndex = 63;
@@ -251,7 +251,7 @@ namespace OneEuresysTemplate
             this.ClientSize = new System.Drawing.Size(620, 260);
             this.Controls.Add(this.tableLayoutPanel4);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "FmAutoDeleteData";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Load += new System.EventHandler(this.FmAutoDeleteData_Load);

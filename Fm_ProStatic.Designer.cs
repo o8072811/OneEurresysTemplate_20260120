@@ -108,7 +108,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftNightBegin_Hour.Name = "nud_ShiftNightBegin_Hour";
-            this.nud_ShiftNightBegin_Hour.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftNightBegin_Hour.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftNightBegin_Hour.TabIndex = 16;
             this.nud_ShiftNightBegin_Hour.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.nud_ShiftNightBegin_Hour.Value = new decimal(new int[] {
@@ -129,7 +129,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftDayEnd_Min.Name = "nud_ShiftDayEnd_Min";
-            this.nud_ShiftDayEnd_Min.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftDayEnd_Min.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftDayEnd_Min.TabIndex = 9;
             this.nud_ShiftDayEnd_Min.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.nud_ShiftDayEnd_Min.Value = new decimal(new int[] {
@@ -162,7 +162,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftNightBegin_Min.Name = "nud_ShiftNightBegin_Min";
-            this.nud_ShiftNightBegin_Min.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftNightBegin_Min.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftNightBegin_Min.TabIndex = 17;
             this.nud_ShiftNightBegin_Min.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
@@ -285,7 +285,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftNightEnd_Min.Name = "nud_ShiftNightEnd_Min";
-            this.nud_ShiftNightEnd_Min.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftNightEnd_Min.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftNightEnd_Min.TabIndex = 19;
             this.nud_ShiftNightEnd_Min.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
@@ -338,7 +338,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftNightEnd_Hour.Name = "nud_ShiftNightEnd_Hour";
-            this.nud_ShiftNightEnd_Hour.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftNightEnd_Hour.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftNightEnd_Hour.TabIndex = 18;
             this.nud_ShiftNightEnd_Hour.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.nud_ShiftNightEnd_Hour.Value = new decimal(new int[] {
@@ -407,7 +407,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftDayBegin_Hour.Name = "nud_ShiftDayBegin_Hour";
-            this.nud_ShiftDayBegin_Hour.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftDayBegin_Hour.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftDayBegin_Hour.TabIndex = 6;
             this.nud_ShiftDayBegin_Hour.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.nud_ShiftDayBegin_Hour.Value = new decimal(new int[] {
@@ -440,7 +440,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftDayEnd_Hour.Name = "nud_ShiftDayEnd_Hour";
-            this.nud_ShiftDayEnd_Hour.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftDayEnd_Hour.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftDayEnd_Hour.TabIndex = 8;
             this.nud_ShiftDayEnd_Hour.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.nud_ShiftDayEnd_Hour.Value = new decimal(new int[] {
@@ -461,7 +461,7 @@ namespace OneEuresysTemplate
             0,
             0});
             this.nud_ShiftDayBegin_Min.Name = "nud_ShiftDayBegin_Min";
-            this.nud_ShiftDayBegin_Min.Size = new System.Drawing.Size(78, 29);
+            this.nud_ShiftDayBegin_Min.Size = new System.Drawing.Size(78, 39);
             this.nud_ShiftDayBegin_Min.TabIndex = 7;
             this.nud_ShiftDayBegin_Min.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             this.nud_ShiftDayBegin_Min.Value = new decimal(new int[] {
@@ -486,7 +486,7 @@ namespace OneEuresysTemplate
             // 
             this.DP_EndTime.Location = new System.Drawing.Point(88, 47);
             this.DP_EndTime.Name = "DP_EndTime";
-            this.DP_EndTime.Size = new System.Drawing.Size(158, 29);
+            this.DP_EndTime.Size = new System.Drawing.Size(158, 39);
             this.DP_EndTime.TabIndex = 3;
             this.DP_EndTime.Value = new System.DateTime(2023, 7, 26, 10, 59, 0, 0);
             // 
@@ -494,7 +494,7 @@ namespace OneEuresysTemplate
             // 
             this.DP_StartTime.Location = new System.Drawing.Point(88, 9);
             this.DP_StartTime.Name = "DP_StartTime";
-            this.DP_StartTime.Size = new System.Drawing.Size(158, 29);
+            this.DP_StartTime.Size = new System.Drawing.Size(158, 39);
             this.DP_StartTime.TabIndex = 2;
             this.DP_StartTime.Value = new System.DateTime(2023, 7, 1, 0, 0, 0, 0);
             // 
@@ -504,7 +504,7 @@ namespace OneEuresysTemplate
             this.label2.ForeColor = System.Drawing.Color.White;
             this.label2.Location = new System.Drawing.Point(9, 53);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(73, 20);
+            this.label2.Size = new System.Drawing.Size(109, 30);
             this.label2.TabIndex = 1;
             this.label2.Text = "結果日期";
             // 
@@ -514,13 +514,13 @@ namespace OneEuresysTemplate
             this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(9, 15);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(73, 20);
+            this.label1.Size = new System.Drawing.Size(109, 30);
             this.label1.TabIndex = 0;
             this.label1.Text = "開始日期";
             // 
             // Fm_PROStatic
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(14F, 30F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(30)))), ((int)(((byte)(30)))));
             this.ClientSize = new System.Drawing.Size(1061, 800);

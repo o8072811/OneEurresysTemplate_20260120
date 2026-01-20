@@ -128,9 +128,12 @@ namespace OneEuresysTemplate
             this.chkIsIDCompare = new System.Windows.Forms.CheckBox();
             this.label6 = new System.Windows.Forms.Label();
             this.tableLayoutPanel8 = new System.Windows.Forms.TableLayoutPanel();
+            this.label19 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
             this.nud_Chipping_Height = new System.Windows.Forms.NumericUpDown();
             this.label16 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
+            this.nud_Chipping_Width = new System.Windows.Forms.NumericUpDown();
             this.groupBox7 = new System.Windows.Forms.GroupBox();
             this.tableLayoutPanel7 = new System.Windows.Forms.TableLayoutPanel();
             this.ckb_IsDetect_GLASS_BR_HOR = new System.Windows.Forms.CheckBox();
@@ -220,9 +223,6 @@ namespace OneEuresysTemplate
             this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.tmRunBatch = new System.Windows.Forms.Timer(this.components);
             this.tmAutoDelete = new System.Windows.Forms.Timer(this.components);
-            this.label19 = new System.Windows.Forms.Label();
-            this.nud_Chipping_Width = new System.Windows.Forms.NumericUpDown();
-            this.label20 = new System.Windows.Forms.Label();
             this.menuStrip1.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.toolStrip1.SuspendLayout();
@@ -248,6 +248,7 @@ namespace OneEuresysTemplate
             this.groupBox1.SuspendLayout();
             this.tableLayoutPanel8.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nud_Chipping_Height)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nud_Chipping_Width)).BeginInit();
             this.groupBox7.SuspendLayout();
             this.tableLayoutPanel7.SuspendLayout();
             this.groupBox6.SuspendLayout();
@@ -274,7 +275,6 @@ namespace OneEuresysTemplate
             ((System.ComponentModel.ISupportInitialize)(this.nudPixelSize)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.nudDistance)).BeginInit();
             this.grbComm.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nud_Chipping_Width)).BeginInit();
             this.SuspendLayout();
             // 
             // menuStrip1
@@ -510,7 +510,7 @@ namespace OneEuresysTemplate
             this.hswin.HMoveContent = true;
             this.hswin.HZoomContent = HalconDotNet.HSmartWindowControl.ZoomContent.WheelForwardZoomsIn;
             this.hswin.Name = "hswin";
-            this.hswin.WindowSize = new System.Drawing.Size(878, 853);
+            this.hswin.WindowSize = new System.Drawing.Size(944, 1014);
             this.hswin.HMouseMove += new HalconDotNet.HMouseEventHandler(this.hSmartWindowControl1_HMouseMove);
             // 
             // toolStripBtn_CamSetting
@@ -564,8 +564,8 @@ namespace OneEuresysTemplate
             // 
             // tsstxtID
             // 
-            resources.ApplyResources(this.tsstxtID, "tsstxtID");
             this.tsstxtID.Name = "tsstxtID";
+            resources.ApplyResources(this.tsstxtID, "tsstxtID");
             // 
             // toolStripLabel2
             // 
@@ -574,14 +574,14 @@ namespace OneEuresysTemplate
             // 
             // tsstxtSN
             // 
-            resources.ApplyResources(this.tsstxtSN, "tsstxtSN");
             this.tsstxtSN.Name = "tsstxtSN";
+            resources.ApplyResources(this.tsstxtSN, "tsstxtSN");
             // 
             // tsstxtIsMatch
             // 
             this.tsstxtIsMatch.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            resources.ApplyResources(this.tsstxtIsMatch, "tsstxtIsMatch");
             this.tsstxtIsMatch.Name = "tsstxtIsMatch";
+            resources.ApplyResources(this.tsstxtIsMatch, "tsstxtIsMatch");
             // 
             // tlpMain
             // 
@@ -938,6 +938,11 @@ namespace OneEuresysTemplate
             this.tableLayoutPanel8.Controls.Add(this.nud_Chipping_Width, 1, 0);
             this.tableLayoutPanel8.Name = "tableLayoutPanel8";
             // 
+            // label19
+            // 
+            resources.ApplyResources(this.label19, "label19");
+            this.label19.Name = "label19";
+            // 
             // label15
             // 
             resources.ApplyResources(this.label15, "label15");
@@ -973,6 +978,37 @@ namespace OneEuresysTemplate
             // 
             resources.ApplyResources(this.label16, "label16");
             this.label16.Name = "label16";
+            // 
+            // label20
+            // 
+            resources.ApplyResources(this.label20, "label20");
+            this.label20.Name = "label20";
+            // 
+            // nud_Chipping_Width
+            // 
+            this.nud_Chipping_Width.DecimalPlaces = 2;
+            resources.ApplyResources(this.nud_Chipping_Width, "nud_Chipping_Width");
+            this.nud_Chipping_Width.Increment = new decimal(new int[] {
+            1,
+            0,
+            0,
+            131072});
+            this.nud_Chipping_Width.Maximum = new decimal(new int[] {
+            99999,
+            0,
+            0,
+            0});
+            this.nud_Chipping_Width.Minimum = new decimal(new int[] {
+            25,
+            0,
+            0,
+            131072});
+            this.nud_Chipping_Width.Name = "nud_Chipping_Width";
+            this.nud_Chipping_Width.Value = new decimal(new int[] {
+            35,
+            0,
+            0,
+            131072});
             // 
             // groupBox7
             // 
@@ -1786,42 +1822,6 @@ namespace OneEuresysTemplate
             this.tmAutoDelete.Interval = 30000;
             this.tmAutoDelete.Tick += new System.EventHandler(this.tmAutoDelete_Tick);
             // 
-            // label19
-            // 
-            resources.ApplyResources(this.label19, "label19");
-            this.label19.Name = "label19";
-            // 
-            // nud_Chipping_Width
-            // 
-            this.nud_Chipping_Width.DecimalPlaces = 2;
-            resources.ApplyResources(this.nud_Chipping_Width, "nud_Chipping_Width");
-            this.nud_Chipping_Width.Increment = new decimal(new int[] {
-            1,
-            0,
-            0,
-            131072});
-            this.nud_Chipping_Width.Maximum = new decimal(new int[] {
-            99999,
-            0,
-            0,
-            0});
-            this.nud_Chipping_Width.Minimum = new decimal(new int[] {
-            25,
-            0,
-            0,
-            131072});
-            this.nud_Chipping_Width.Name = "nud_Chipping_Width";
-            this.nud_Chipping_Width.Value = new decimal(new int[] {
-            35,
-            0,
-            0,
-            131072});
-            // 
-            // label20
-            // 
-            resources.ApplyResources(this.label20, "label20");
-            this.label20.Name = "label20";
-            // 
             // FormMain
             // 
             resources.ApplyResources(this, "$this");
@@ -1872,6 +1872,7 @@ namespace OneEuresysTemplate
             this.tableLayoutPanel8.ResumeLayout(false);
             this.tableLayoutPanel8.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nud_Chipping_Height)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.nud_Chipping_Width)).EndInit();
             this.groupBox7.ResumeLayout(false);
             this.tableLayoutPanel7.ResumeLayout(false);
             this.tableLayoutPanel7.PerformLayout();
@@ -1909,7 +1910,6 @@ namespace OneEuresysTemplate
             ((System.ComponentModel.ISupportInitialize)(this.nudDistance)).EndInit();
             this.grbComm.ResumeLayout(false);
             this.grbComm.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.nud_Chipping_Width)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
